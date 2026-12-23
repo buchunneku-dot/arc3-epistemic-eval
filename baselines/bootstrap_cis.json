@@ -1,0 +1,236 @@
+{
+  "seed": 20261024,
+  "resamples": 10000,
+  "comparisons": {
+    "hard10_gpu:v5.12_minus_v5.11:score": {
+      "n_clusters": 10,
+      "mean_delta": 4.3789,
+      "ci_95": [
+        0.9681,
+        9.0476
+      ],
+      "improved": 3,
+      "regressed": 1
+    },
+    "hard10_gpu:v5.12_minus_v5.1:score": {
+      "n_clusters": 10,
+      "mean_delta": 0.3969,
+      "ci_95": [
+        -7.0981,
+        6.0548
+      ],
+      "improved": 5,
+      "regressed": 2
+    },
+    "hard10_gpu:v5.13_minus_v5.1:score": {
+      "n_clusters": 10,
+      "mean_delta": -9.3407,
+      "ci_95": [
+        -24.1526,
+        2.1097
+      ],
+      "improved": 4,
+      "regressed": 4
+    },
+    "hard10_gpu:v5.14_minus_v5.1:score": {
+      "n_clusters": 10,
+      "mean_delta": -22.4124,
+      "ci_95": [
+        -49.9093,
+        1.4337
+      ],
+      "improved": 2,
+      "regressed": 8
+    },
+    "hard10_gpu:v5.15_minus_v5.1:score": {
+      "n_clusters": 10,
+      "mean_delta": -4.5082,
+      "ci_95": [
+        -14.6023,
+        3.1761
+      ],
+      "improved": 4,
+      "regressed": 2
+    },
+    "hard10_gpu:v5.14_minus_v5.12:score": {
+      "n_clusters": 10,
+      "mean_delta": -22.8093,
+      "ci_95": [
+        -46.7857,
+        -1.6585
+      ],
+      "improved": 2,
+      "regressed": 7
+    },
+    "hard10_gpu:v5.11_minus_v5.1:score": {
+      "n_clusters": 10,
+      "mean_delta": -3.982,
+      "ci_95": [
+        -11.3541,
+        1.8118
+      ],
+      "improved": 4,
+      "regressed": 4
+    },
+    "hard3_gpu:v5.6_minus_v5.1:score": {
+      "n_clusters": 3,
+      "mean_delta": -24.4028,
+      "ci_95": [
+        -52.381,
+        27.9221
+      ],
+      "improved": 1,
+      "regressed": 2
+    },
+    "api_v4_3games:current_minus_claude_v1:score": {
+      "n_clusters": 3,
+      "mean_delta": 8.061,
+      "ci_95": [
+        0.0,
+        14.2857
+      ],
+      "improved": 2,
+      "regressed": 0
+    },
+    "v52_r03_3games:v5.2_minus_v5.1:score": {
+      "n_clusters": 3,
+      "mean_delta": 7.72,
+      "ci_95": [
+        0.0,
+        18.3981
+      ],
+      "improved": 2,
+      "regressed": 0
+    },
+    "public25_text:deepseek_r2_minus_luna_max:score": {
+      "n_clusters": 25,
+      "mean_delta": 0.309,
+      "ci_95": [
+        -0.255,
+        0.9841
+      ],
+      "improved": 3,
+      "regressed": 2
+    },
+    "g11_g20:gpt-6.3-astra_minus_raw:score": {
+      "n_clusters": 10,
+      "mean_delta": 0.0,
+      "ci_95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "regressed": 0
+    },
+    "g11_g20:gpt-6.3-astra_minus_raw:actions": {
+      "n_clusters": 10,
+      "mean_delta": 1.2,
+      "ci_95": [
+        -3.1,
+        7.4
+      ],
+      "improved": 4,
+      "regressed": 6
+    },
+    "g11_g20:gpt-6.3-astra_minus_raw:tokens": {
+      "n_clusters": 10,
+      "mean_delta": 16016,
+      "ci_95": [
+        8759.6,
+        23460.2
+      ],
+      "improved": 9,
+      "regressed": 1
+    },
+    "g11_g20:gpt-6.2-astra_minus_raw:score": {
+      "n_clusters": 10,
+      "mean_delta": 0.0,
+      "ci_95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "regressed": 0
+    },
+    "g11_g20:gpt-6.2-astra_minus_raw:actions": {
+      "n_clusters": 10,
+      "mean_delta": 0.4,
+      "ci_95": [
+        -3.6,
+        4.6
+      ],
+      "improved": 5,
+      "regressed": 5
+    },
+    "g11_g20:gpt-6.2-astra_minus_raw:tokens": {
+      "n_clusters": 10,
+      "mean_delta": 16587.4,
+      "ci_95": [
+        7397.8,
+        25122.1
+      ],
+      "improved": 8,
+      "regressed": 2
+    },
+    "g11_g20:gpt-6-astra_minus_raw:score": {
+      "n_clusters": 10,
+      "mean_delta": 0.0,
+      "ci_95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "regressed": 0
+    },
+    "g11_g20:gpt-6-astra_minus_raw:actions": {
+      "n_clusters": 10,
+      "mean_delta": -8.8,
+      "ci_95": [
+        -11.4,
+        -6.1
+      ],
+      "improved": 0,
+      "regressed": 10
+    },
+    "g11_g20:gpt-6-astra_minus_raw:tokens": {
+      "n_clusters": 10,
+      "mean_delta": 29270.8,
+      "ci_95": [
+        20770.6,
+        38562.8
+      ],
+      "improved": 10,
+      "regressed": 0
+    },
+    "tier3_luna_max:gpt-6.3-astra_minus_raw:solved_pct_by_task_n4": {
+      "n_clusters": 4,
+      "mean_delta": -35.0,
+      "ci_95": [
+        -65.0,
+        -20.0
+      ],
+      "improved": 0,
+      "regressed": 4
+    },
+    "tier3_luna_max:gpt-6.2-astra_minus_raw:solved_pct_by_task_n4": {
+      "n_clusters": 4,
+      "mean_delta": -65.0,
+      "ci_95": [
+        -95.0,
+        -20.0
+      ],
+      "improved": 0,
+      "regressed": 3
+    },
+    "tier3_luna_max:gpt-6-astra_minus_raw:solved_pct_by_task_n4": {
+      "n_clusters": 4,
+      "mean_delta": -30.0,
+      "ci_95": [
+        -65.0,
+        -5.0
+      ],
+      "improved": 0,
+      "regressed": 3
+    }
+  }
+}

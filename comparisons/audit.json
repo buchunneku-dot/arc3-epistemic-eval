@@ -1,0 +1,36 @@
+{
+  "max_prompt_chars": 2000,
+  "audits": [
+    {
+      "teacher_id": "gpt-6.3-astra",
+      "present": true,
+      "contract_ok": true,
+      "prompt_delta_chars": 1231,
+      "artifact_sha256": "83f86b88d483fdb5de0ef8f6295980446bd258933e58318bf04cb2f68b090172",
+      "self_test_passed": true,
+      "reasoning_effort": "max",
+      "issues": []
+    },
+    {
+      "teacher_id": "gpt-6.2-astra",
+      "present": true,
+      "contract_ok": true,
+      "prompt_delta_chars": 1096,
+      "artifact_sha256": "3f488f721a37a7cc8859dba550005c52b7a57b0cd45be8e10e476210bd9e8698",
+      "self_test_passed": true,
+      "reasoning_effort": "max",
+      "issues": []
+    },
+    {
+      "teacher_id": "gpt-6-astra",
+      "present": true,
+      "contract_ok": true,
+      "prompt_delta_chars": 1366,
+      "artifact_sha256": "3eb2049a4773816e13811900a5b4be6cfd8549ecfd08ac81130885e2312a333e",
+      "self_test_passed": true,
+      "reasoning_effort": "max",
+      "issues": []
+    }
+  ],
+  "student_comparisons": []
+}

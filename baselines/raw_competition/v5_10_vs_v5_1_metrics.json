@@ -1,0 +1,515 @@
+{
+  "v5.1": {
+    "lp85": {
+      "score": 100.0,
+      "levels": 8,
+      "actions": 158,
+      "actions_per_level": [
+        5,
+        11,
+        17,
+        28,
+        12,
+        28,
+        20,
+        37
+      ],
+      "seconds": 1548.115242295,
+      "seconds_per_level": [
+        113.967,
+        171.319,
+        79.481,
+        156.695,
+        195.566,
+        417.317,
+        109.803,
+        303.349
+      ],
+      "generated_tokens_from_solver_note": 161297,
+      "python_calls": 97,
+      "tool_tracebacks": [
+        {
+          "line": 265,
+          "level": 1,
+          "message": "TypeError: object of type 'int' has no len()"
+        },
+        {
+          "line": 2065,
+          "level": 2,
+          "message": "NameError: name 'open' is not defined"
+        },
+        {
+          "line": 5370,
+          "level": 3,
+          "message": "NameError: name 'L' is not defined"
+        },
+        {
+          "line": 12514,
+          "level": 5,
+          "message": "KeyError: None"
+        },
+        {
+          "line": 17715,
+          "level": 6,
+          "message": "ImportError: Module 'pickle' is not allowed in the sandbox."
+        },
+        {
+          "line": 19040,
+          "level": 6,
+          "message": "AttributeError: 'HistoryEntryView' object has no attribute 'step'"
+        },
+        {
+          "line": 24334,
+          "level": 8,
+          "message": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "line": 24775,
+          "level": 8,
+          "message": "ImportError: Module 'sys' is not allowed in the sandbox."
+        }
+      ],
+      "tool_timeouts": [],
+      "code_snippets_referencing_helper": {
+        "read_pattern": 5,
+        "compare_patterns": 0
+      },
+      "transcript_sha256": "348ca164a152055d9471f3dd6d42cdc1cc134dd0d33b17b2722b9bd1fc7fa9ab"
+    },
+    "s5i5": {
+      "score": 4.363642372626426,
+      "levels": 2,
+      "actions": 204,
+      "actions_per_level": [
+        19,
+        185,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seconds": 1806.687800268,
+      "seconds_per_level": [
+        134.626,
+        1649.282,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "generated_tokens_from_solver_note": 195232,
+      "python_calls": 78,
+      "tool_tracebacks": [
+        {
+          "line": 274,
+          "level": 1,
+          "message": "TypeError: object of type 'int' has no len()"
+        },
+        {
+          "line": 11591,
+          "level": 2,
+          "message": "KeyError: 'results'"
+        },
+        {
+          "line": 12106,
+          "level": 2,
+          "message": "KeyError: 'results'"
+        },
+        {
+          "line": 12551,
+          "level": 2,
+          "message": "KeyError: 'color_changes'"
+        },
+        {
+          "line": 12911,
+          "level": 2,
+          "message": "KeyError: 'results'"
+        },
+        {
+          "line": 13355,
+          "level": 2,
+          "message": "KeyError: 'results'"
+        },
+        {
+          "line": 13714,
+          "level": 2,
+          "message": "KeyError: 'results'"
+        },
+        {
+          "line": 15106,
+          "level": 2,
+          "message": "KeyError: 'results'"
+        },
+        {
+          "line": 15480,
+          "level": 2,
+          "message": "KeyError: 'results'"
+        },
+        {
+          "line": 18543,
+          "level": 2,
+          "message": "ValueError: box is empty or outside the visible frame"
+        },
+        {
+          "line": 18675,
+          "level": 2,
+          "message": "ValueError: box is empty or outside the visible frame"
+        }
+      ],
+      "tool_timeouts": [],
+      "code_snippets_referencing_helper": {
+        "read_pattern": 55,
+        "compare_patterns": 0
+      },
+      "transcript_sha256": "12eeac00a050d654faeff6fc76b131376fa71b2159c7a111b1cabcb35d0d1edc"
+    },
+    "tr87": {
+      "score": 100.0,
+      "levels": 6,
+      "actions": 296,
+      "actions_per_level": [
+        28,
+        33,
+        32,
+        42,
+        60,
+        101
+      ],
+      "seconds": 1590.5801025580004,
+      "seconds_per_level": [
+        253.988,
+        97.968,
+        89.98,
+        75.57,
+        461.214,
+        610.961
+      ],
+      "generated_tokens_from_solver_note": 149881,
+      "python_calls": 101,
+      "tool_tracebacks": [
+        {
+          "line": 270,
+          "level": 1,
+          "message": "TypeError: object of type 'int' has no len()"
+        },
+        {
+          "line": 514,
+          "level": 1,
+          "message": "KeyError: 0"
+        },
+        {
+          "line": 2577,
+          "level": 1,
+          "message": "NameError: name 'top_c' is not defined"
+        },
+        {
+          "line": 8225,
+          "level": 3,
+          "message": "ValueError: not enough values to unpack (expected 2, got 1)"
+        },
+        {
+          "line": 9805,
+          "level": 4,
+          "message": "KeyError: ((1, 0, 0, 1, 1), (0, 0, 0, 0, 1), (1, 0, 0, 0, 1), (1, 0, 0, 0, 0), (1, 1, 0, 0, 1))"
+        },
+        {
+          "line": 9884,
+          "level": 4,
+          "message": "KeyError: '1110110000000000000110111'"
+        },
+        {
+          "line": 10190,
+          "level": 4,
+          "message": "NameError: name 'globals' is not defined"
+        },
+        {
+          "line": 10947,
+          "level": 5,
+          "message": "NameError: name 'globals' is not defined"
+        },
+        {
+          "line": 16574,
+          "level": 6,
+          "message": "AttributeError: 'dict' object has no attribute 'nodes'"
+        },
+        {
+          "line": 18909,
+          "level": 6,
+          "message": "TypeError: '<' not supported between instances of 'dict' and 'dict'"
+        },
+        {
+          "line": 22281,
+          "level": 6,
+          "message": "NameError: name 'pn' is not defined"
+        }
+      ],
+      "tool_timeouts": [],
+      "code_snippets_referencing_helper": {
+        "read_pattern": 5,
+        "compare_patterns": 0
+      },
+      "transcript_sha256": "f2e153822471efec6d66b2b5fdb703dbdf17fc1fce3c4d07322ff92f05126296"
+    },
+    "_summary": {
+      "mean_score": 68.1212141242088,
+      "levels_completed": 16,
+      "system_characters": 15170,
+      "model_requests": 282,
+      "python_calls": 276,
+      "gameplay_wall_seconds": 1807.254443
+    }
+  },
+  "v5.10": {
+    "lp85": {
+      "score": 100.0,
+      "levels": 8,
+      "actions": 145,
+      "actions_per_level": [
+        9,
+        15,
+        17,
+        22,
+        18,
+        21,
+        9,
+        34
+      ],
+      "seconds": 1203.904178333,
+      "seconds_per_level": [
+        98.904,
+        186.974,
+        69.302,
+        158.163,
+        76.732,
+        222.837,
+        97.889,
+        292.517
+      ],
+      "generated_tokens_from_solver_note": 123074,
+      "python_calls": 90,
+      "tool_tracebacks": [
+        {
+          "line": 373,
+          "level": 1,
+          "message": "ValueError: box must divide exactly into the proposed cell_shape"
+        },
+        {
+          "line": 418,
+          "level": 1,
+          "message": "KeyError: 'pattern'"
+        },
+        {
+          "line": 779,
+          "level": 1,
+          "message": "ValueError: box must divide exactly into the proposed cell_shape"
+        },
+        {
+          "line": 2379,
+          "level": 2,
+          "message": "KeyError: 'changed_cell_count'"
+        },
+        {
+          "line": 4272,
+          "level": 2,
+          "message": "KeyError: (8, 2)"
+        },
+        {
+          "line": 4415,
+          "level": 2,
+          "message": "NameError: name 'LP' is not defined"
+        },
+        {
+          "line": 8187,
+          "level": 4,
+          "message": "KeyError: 'changed_cell_count'"
+        },
+        {
+          "line": 14922,
+          "level": 6,
+          "message": "NameError: name 'STARS' is not defined"
+        },
+        {
+          "line": 16983,
+          "level": 7,
+          "message": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "line": 19617,
+          "level": 8,
+          "message": "AttributeError: 'HistoryEntryView' object has no attribute 'step'"
+        }
+      ],
+      "tool_timeouts": [],
+      "code_snippets_referencing_helper": {
+        "read_pattern": 6,
+        "compare_patterns": 0
+      },
+      "transcript_sha256": "7e7d69a33b8d50e21f637bca609ab116a39cfae782e088b1f0f55cac730b4f04"
+    },
+    "s5i5": {
+      "score": 8.333333333333332,
+      "levels": 2,
+      "actions": 75,
+      "actions_per_level": [
+        18,
+        56,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seconds": 1810.5484837059998,
+      "seconds_per_level": [
+        140.818,
+        1467.83,
+        84.692,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "generated_tokens_from_solver_note": 215621,
+      "python_calls": 49,
+      "tool_tracebacks": [
+        {
+          "line": 4121,
+          "level": 2,
+          "message": "StaleStateActionError: MOUSE(row=31, col=52) was not executed. The action immediately before it, MOUSE(row=20, col=34), was a no-op - it produced no change inside the board area - so positions and paths computed since then may be wrong, which is why execution has been halted here. Re-read current_frame and last_action_call_result, work out why nothing moved, then act on what you find. (StaleStateActionError can be caught if a snippet has good reason to keep acting through no-ops.)"
+        },
+        {
+          "line": 9970,
+          "level": 2,
+          "message": "ImportError: Module 'time' is not allowed in the sandbox."
+        },
+        {
+          "line": 12680,
+          "level": 2,
+          "message": "StaleStateActionError: MOUSE(row=56, col=12) was not executed. The action immediately before it, MOUSE(row=56, col=12), was a no-op - it produced no change inside the board area - so positions and paths computed since then may be wrong, which is why execution has been halted here. Re-read current_frame and last_action_call_result, work out why nothing moved, then act on what you find. (StaleStateActionError can be caught if a snippet has good reason to keep acting through no-ops.)"
+        },
+        {
+          "line": 15614,
+          "level": 2,
+          "message": "ValueError: min() iterable argument is empty"
+        }
+      ],
+      "tool_timeouts": [
+        {
+          "line": 9067,
+          "level": 2
+        }
+      ],
+      "code_snippets_referencing_helper": {
+        "read_pattern": 0,
+        "compare_patterns": 0
+      },
+      "transcript_sha256": "bdb4770e75dea175297f5392c61c163b3ddfc3cf8278baf29f9f5e021a6ede5b"
+    },
+    "tr87": {
+      "score": 88.7712931859482,
+      "levels": 6,
+      "actions": 452,
+      "actions_per_level": [
+        32,
+        33,
+        30,
+        34,
+        70,
+        253
+      ],
+      "seconds": 1495.147045576,
+      "seconds_per_level": [
+        372.165,
+        89.533,
+        79.28,
+        81.718,
+        397.907,
+        473.261
+      ],
+      "generated_tokens_from_solver_note": 130495,
+      "python_calls": 99,
+      "tool_tracebacks": [
+        {
+          "line": 739,
+          "level": 1,
+          "message": "NameError: name 'blue' is not defined"
+        },
+        {
+          "line": 3004,
+          "level": 1,
+          "message": "KeyError: 'changed_cell_count'"
+        },
+        {
+          "line": 6712,
+          "level": 1,
+          "message": "IndexError: tuple index out of range"
+        },
+        {
+          "line": 7571,
+          "level": 2,
+          "message": "NameError: name 'D' is not defined"
+        },
+        {
+          "line": 8825,
+          "level": 2,
+          "message": "TypeError: list indices must be integers or slices, not NoneType"
+        },
+        {
+          "line": 10404,
+          "level": 3,
+          "message": "ValueError: ('10101', '00000', '10111', '10101', '11101') is not in list"
+        },
+        {
+          "line": 11979,
+          "level": 4,
+          "message": "KeyError: ('00000', '00000', '00000', '00000', '00000')"
+        },
+        {
+          "line": 17343,
+          "level": 5,
+          "message": "TypeError: '<' not supported between instances of 'tuple' and 'list'"
+        },
+        {
+          "line": 17405,
+          "level": 5,
+          "message": "TerminalStateActionError: the previous action reported level_completed. A new level has been loaded, so the board you planned against is gone and this action was not executed. The next turn begins from the new state."
+        },
+        {
+          "line": 20701,
+          "level": 6,
+          "message": "NameError: name 'snap5' is not defined"
+        },
+        {
+          "line": 22813,
+          "level": 6,
+          "message": "TerminalStateActionError: the previous action reported run_complete. The run is finished and this action was not executed."
+        }
+      ],
+      "tool_timeouts": [
+        {
+          "line": 20349,
+          "level": 6
+        }
+      ],
+      "code_snippets_referencing_helper": {
+        "read_pattern": 8,
+        "compare_patterns": 0
+      },
+      "transcript_sha256": "4403be4360fd5b4da260b6d59052a95602b2cf27b27539fe0d1db1e2cbe9533a"
+    },
+    "_summary": {
+      "mean_score": 65.70154217309384,
+      "levels_completed": 16,
+      "system_characters": 13390,
+      "model_requests": 247,
+      "python_calls": 238,
+      "gameplay_wall_seconds": 1810.721425
+    }
+  }
+}

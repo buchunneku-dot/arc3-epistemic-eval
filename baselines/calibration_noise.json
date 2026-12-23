@@ -1,0 +1,18 @@
+{
+  "origin": "external_public_M2_archive_not_our_agent",
+  "game_count": 25,
+  "passes_per_game": 4,
+  "overall_mean": 46.49303650607189,
+  "per_pass_macro_means": [
+    45.80393014455235,
+    45.5885354034618,
+    47.45733624590528,
+    47.12234423036811
+  ],
+  "same_version_first_two_vs_last_two_mean_delta": 1.5936074641296176,
+  "same_version_game_cluster_95_ci": [
+    -4.548349083884191,
+    7.848670399392942
+  ],
+  "interpretation": "Same source and one public run can show different pass-group means; do not promote by a single lucky run."
+}

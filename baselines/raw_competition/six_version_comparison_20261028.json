@@ -1,0 +1,1307 @@
+{
+  "checked_utc": "2026-10-27T17:29:25.934141+00:00",
+  "input_checks_passed": true,
+  "input_errors": [],
+  "summary": {
+    "v5.1": {
+      "mean_score": 29.616960192779676,
+      "levels": 28,
+      "total_levels": 68,
+      "won": 2,
+      "actions": 1179,
+      "model_requests": 681,
+      "python_calls": 668,
+      "generated_tokens_from_solver_notes": 1060253,
+      "system_characters": [
+        15170
+      ],
+      "prediction_checks": 0,
+      "probes": 0,
+      "knowledge_records": 0,
+      "knowledge_revisions": 0,
+      "knowledge_recording_errors": 0,
+      "startup_before_gameplay_seconds": 618.5425086021423,
+      "benchmark_seconds": 1809.420028
+    },
+    "v5.11": {
+      "mean_score": 25.634920634920633,
+      "levels": 25,
+      "total_levels": 68,
+      "won": 1,
+      "actions": 923,
+      "model_requests": 636,
+      "python_calls": 621,
+      "prediction_checks": 801,
+      "probes": 121,
+      "prediction_mismatch_stop_errors": 48,
+      "invalid_evidence_errors": 0,
+      "knowledge_recording_errors": 0,
+      "knowledge_records": 0,
+      "knowledge_revisions": 0,
+      "startup_before_gameplay_seconds": 746.6563756465912,
+      "benchmark_seconds": 1814.890216,
+      "system_characters": [
+        16847
+      ],
+      "generated_tokens_from_solver_notes": 1023044
+    },
+    "v5.12": {
+      "mean_score": 30.013857394809776,
+      "levels": 29,
+      "total_levels": 68,
+      "won": 1,
+      "actions": 1090,
+      "model_requests": 661,
+      "python_calls": 653,
+      "prediction_checks": 969,
+      "probes": 120,
+      "prediction_mismatch_stop_errors": 29,
+      "invalid_evidence_errors": 13,
+      "knowledge_recording_errors": 0,
+      "knowledge_records": 20,
+      "knowledge_revisions": 32,
+      "startup_before_gameplay_seconds": 1736.212298631668,
+      "benchmark_seconds": 1811.291871,
+      "system_characters": [
+        16805
+      ],
+      "generated_tokens_from_solver_notes": 1030240
+    },
+    "v5.13": {
+      "mean_score": 20.276234567901234,
+      "levels": 22,
+      "total_levels": 68,
+      "won": 1,
+      "actions": 1026,
+      "model_requests": 668,
+      "system_characters": [
+        13954
+      ],
+      "generated_tokens_from_solver_notes": 1094870,
+      "startup_before_gameplay_seconds": 604.4367296695709,
+      "python_calls": 668
+    },
+    "v5.14": {
+      "mean_score": 7.204581164608936,
+      "levels": 10,
+      "total_levels": 68,
+      "won": 0,
+      "actions": 942,
+      "model_requests": 669,
+      "system_characters": [
+        15809
+      ],
+      "generated_tokens_from_solver_notes": 1063493,
+      "startup_before_gameplay_seconds": 877.3458497524261,
+      "python_calls": 663,
+      "knowledge_records": 33,
+      "knowledge_revisions": 43,
+      "knowledge_recording_errors": 0
+    },
+    "v5.15": {
+      "mean_score": 25.108793731689452,
+      "levels": 27,
+      "total_levels": 68,
+      "won": 1,
+      "actions": 982,
+      "model_requests": 655,
+      "python_calls": 638,
+      "generated_tokens_from_solver_notes": 1099939,
+      "system_characters": [
+        17551
+      ],
+      "prediction_checks": 821,
+      "probes": 160,
+      "knowledge_records": 22,
+      "knowledge_revisions": 33,
+      "knowledge_recording_errors": 0,
+      "startup_before_gameplay_seconds": 865.3920876979828,
+      "benchmark_seconds": 1810.900463
+    }
+  },
+  "games": {
+    "v5.1": {
+      "sk48": {
+        "levels": 1,
+        "total_levels": 8,
+        "score": 2.7777777777777777,
+        "actions": 46,
+        "per_level_actions": [
+          21,
+          25,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.705486514,
+        "state": "gave_up"
+      },
+      "tn36": {
+        "levels": 1,
+        "total_levels": 7,
+        "score": 3.571428571428571,
+        "actions": 61,
+        "per_level_actions": [
+          12,
+          49,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.652098774,
+        "state": "gave_up"
+      },
+      "m0r0": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 100,
+        "per_level_actions": [
+          20,
+          52,
+          28,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1807.1079528579999,
+        "state": "gave_up"
+      },
+      "dc22": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 13.542410714285714,
+        "actions": 186,
+        "per_level_actions": [
+          80,
+          89,
+          17,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.625315265,
+        "state": "gave_up"
+      },
+      "sc25": {
+        "levels": 4,
+        "total_levels": 6,
+        "score": 47.61904761904761,
+        "actions": 223,
+        "per_level_actions": [
+          31,
+          5,
+          30,
+          74,
+          83,
+          0
+        ],
+        "seconds": 1804.3383781569999,
+        "state": "gave_up"
+      },
+      "sp80": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 52,
+        "per_level_actions": [
+          21,
+          30,
+          1,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1808.9982270799999,
+        "state": "gave_up"
+      },
+      "sb26": {
+        "levels": 8,
+        "total_levels": 8,
+        "score": 94.08639743393532,
+        "actions": 157,
+        "per_level_actions": [
+          9,
+          33,
+          15,
+          15,
+          17,
+          19,
+          17,
+          32
+        ],
+        "seconds": 1026.792553626,
+        "state": "won"
+      },
+      "s5i5": {
+        "levels": 1,
+        "total_levels": 8,
+        "score": 2.5195263290501386,
+        "actions": 35,
+        "per_level_actions": [
+          21,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.455651426,
+        "state": "gave_up"
+      },
+      "tr87": {
+        "levels": 6,
+        "total_levels": 6,
+        "score": 100.0,
+        "actions": 239,
+        "per_level_actions": [
+          32,
+          32,
+          32,
+          29,
+          49,
+          65
+        ],
+        "seconds": 1570.716188095,
+        "state": "won"
+      },
+      "g50t": {
+        "levels": 1,
+        "total_levels": 7,
+        "score": 3.481584910843043,
+        "actions": 80,
+        "per_level_actions": [
+          79,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1802.2802784180003,
+        "state": "gave_up"
+      }
+    },
+    "v5.11": {
+      "dc22": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 94,
+        "per_level_actions": [
+          30,
+          59,
+          5,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.456013589,
+        "state": "gave_up"
+      },
+      "g50t": {
+        "levels": 0,
+        "total_levels": 7,
+        "score": 0.0,
+        "actions": 57,
+        "per_level_actions": [
+          57,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.1273715360003,
+        "state": "gave_up"
+      },
+      "m0r0": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 70,
+        "per_level_actions": [
+          21,
+          37,
+          12,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.374085641,
+        "state": "gave_up"
+      },
+      "sc25": {
+        "levels": 3,
+        "total_levels": 6,
+        "score": 28.57142857142857,
+        "actions": 144,
+        "per_level_actions": [
+          46,
+          5,
+          31,
+          62,
+          0,
+          0
+        ],
+        "seconds": 1800.3818197859998,
+        "state": "gave_up"
+      },
+      "sk48": {
+        "levels": 0,
+        "total_levels": 8,
+        "score": 0.0,
+        "actions": 87,
+        "per_level_actions": [
+          87,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1805.893642559,
+        "state": "gave_up"
+      },
+      "tn36": {
+        "levels": 2,
+        "total_levels": 7,
+        "score": 10.714285714285714,
+        "actions": 62,
+        "per_level_actions": [
+          13,
+          44,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.6240527459997,
+        "state": "gave_up"
+      },
+      "tr87": {
+        "levels": 5,
+        "total_levels": 6,
+        "score": 71.42857142857143,
+        "actions": 191,
+        "per_level_actions": [
+          36,
+          33,
+          28,
+          29,
+          65,
+          0
+        ],
+        "seconds": 1807.875475433,
+        "state": "gave_up"
+      },
+      "s5i5": {
+        "levels": 1,
+        "total_levels": 8,
+        "score": 2.7777777777777777,
+        "actions": 42,
+        "per_level_actions": [
+          17,
+          25,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.1937690230002,
+        "state": "gave_up"
+      },
+      "sp80": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 33,
+        "per_level_actions": [
+          11,
+          9,
+          13,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1814.541180679,
+        "state": "gave_up"
+      },
+      "sb26": {
+        "levels": 8,
+        "total_levels": 8,
+        "score": 100.0,
+        "actions": 143,
+        "per_level_actions": [
+          9,
+          27,
+          15,
+          18,
+          20,
+          19,
+          18,
+          17
+        ],
+        "seconds": 1367.3614412620002,
+        "state": "won"
+      }
+    },
+    "v5.12": {
+      "dc22": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 120,
+        "per_level_actions": [
+          52,
+          50,
+          18,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.4359246249996,
+        "state": "gave_up"
+      },
+      "g50t": {
+        "levels": 2,
+        "total_levels": 7,
+        "score": 10.714285714285714,
+        "actions": 88,
+        "per_level_actions": [
+          43,
+          31,
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.2009985559998,
+        "state": "gave_up"
+      },
+      "m0r0": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 93,
+        "per_level_actions": [
+          18,
+          37,
+          38,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1808.52041374,
+        "state": "gave_up"
+      },
+      "sc25": {
+        "levels": 4,
+        "total_levels": 6,
+        "score": 47.61904761904761,
+        "actions": 145,
+        "per_level_actions": [
+          38,
+          7,
+          27,
+          65,
+          8,
+          0
+        ],
+        "seconds": 1807.7177264310003,
+        "state": "gave_up"
+      },
+      "sk48": {
+        "levels": 0,
+        "total_levels": 8,
+        "score": 0.0,
+        "actions": 54,
+        "per_level_actions": [
+          54,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1810.2828226390002,
+        "state": "gave_up"
+      },
+      "tn36": {
+        "levels": 2,
+        "total_levels": 7,
+        "score": 10.714285714285714,
+        "actions": 63,
+        "per_level_actions": [
+          11,
+          20,
+          32,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1804.711694662,
+        "state": "gave_up"
+      },
+      "tr87": {
+        "levels": 5,
+        "total_levels": 6,
+        "score": 71.42857142857143,
+        "actions": 292,
+        "per_level_actions": [
+          23,
+          32,
+          28,
+          35,
+          49,
+          125
+        ],
+        "seconds": 1801.2511435150004,
+        "state": "gave_up"
+      },
+      "s5i5": {
+        "levels": 1,
+        "total_levels": 8,
+        "score": 2.5195263290501386,
+        "actions": 47,
+        "per_level_actions": [
+          21,
+          26,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.2481780050002,
+        "state": "gave_up"
+      },
+      "sp80": {
+        "levels": 3,
+        "total_levels": 6,
+        "score": 28.57142857142857,
+        "actions": 41,
+        "per_level_actions": [
+          7,
+          13,
+          20,
+          1,
+          0,
+          0
+        ],
+        "seconds": 1800.3084332449998,
+        "state": "gave_up"
+      },
+      "sb26": {
+        "levels": 8,
+        "total_levels": 8,
+        "score": 100.0,
+        "actions": 147,
+        "per_level_actions": [
+          9,
+          36,
+          15,
+          15,
+          19,
+          19,
+          17,
+          17
+        ],
+        "seconds": 1008.086409304,
+        "state": "won"
+      }
+    },
+    "v5.13": {
+      "sk48": {
+        "levels": 1,
+        "total_levels": 8,
+        "score": 2.7777777777777777,
+        "actions": 57,
+        "per_level_actions": [
+          37,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.4921787310002
+      },
+      "tn36": {
+        "levels": 0,
+        "total_levels": 7,
+        "score": 0.0,
+        "actions": 31,
+        "per_level_actions": [
+          31,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.537760084
+      },
+      "m0r0": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 111,
+        "per_level_actions": [
+          30,
+          58,
+          23,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.4247112829999
+      },
+      "dc22": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 109,
+        "per_level_actions": [
+          49,
+          55,
+          5,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.4246843429999
+      },
+      "sc25": {
+        "levels": 0,
+        "total_levels": 6,
+        "score": 0.0,
+        "actions": 145,
+        "per_level_actions": [
+          145,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.899995105
+      },
+      "sp80": {
+        "levels": 1,
+        "total_levels": 6,
+        "score": 4.761904761904762,
+        "actions": 42,
+        "per_level_actions": [
+          8,
+          34,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1801.4383815879999
+      },
+      "sb26": {
+        "levels": 8,
+        "total_levels": 8,
+        "score": 100.0,
+        "actions": 186,
+        "per_level_actions": [
+          17,
+          69,
+          15,
+          15,
+          17,
+          19,
+          17,
+          17
+        ],
+        "state": "won",
+        "seconds": 1638.280006378
+      },
+      "s5i5": {
+        "levels": 2,
+        "total_levels": 8,
+        "score": 8.317901234567902,
+        "actions": 62,
+        "per_level_actions": [
+          24,
+          29,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.44763925
+      },
+      "tr87": {
+        "levels": 4,
+        "total_levels": 6,
+        "score": 47.61904761904761,
+        "actions": 179,
+        "per_level_actions": [
+          34,
+          33,
+          33,
+          28,
+          51,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.247174412
+      },
+      "g50t": {
+        "levels": 2,
+        "total_levels": 7,
+        "score": 10.714285714285714,
+        "actions": 104,
+        "per_level_actions": [
+          57,
+          31,
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.4364333559997
+      }
+    },
+    "v5.14": {
+      "sk48": {
+        "levels": 0,
+        "total_levels": 8,
+        "score": 0.0,
+        "actions": 141,
+        "per_level_actions": [
+          141,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1801.3904121760002
+      },
+      "tn36": {
+        "levels": 4,
+        "total_levels": 7,
+        "score": 35.714285714285715,
+        "actions": 90,
+        "per_level_actions": [
+          18,
+          26,
+          12,
+          21,
+          13,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1801.0238882780004
+      },
+      "m0r0": {
+        "levels": 3,
+        "total_levels": 6,
+        "score": 28.57142857142857,
+        "actions": 117,
+        "per_level_actions": [
+          17,
+          36,
+          64,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1804.779560132
+      },
+      "dc22": {
+        "levels": 0,
+        "total_levels": 6,
+        "score": 0.0,
+        "actions": 65,
+        "per_level_actions": [
+          65,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.454172141
+      },
+      "sc25": {
+        "levels": 0,
+        "total_levels": 6,
+        "score": 0.0,
+        "actions": 160,
+        "per_level_actions": [
+          160,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1807.9420014880002
+      },
+      "sp80": {
+        "levels": 1,
+        "total_levels": 6,
+        "score": 4.761904761904762,
+        "actions": 40,
+        "per_level_actions": [
+          6,
+          34,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.3377974720001
+      },
+      "sb26": {
+        "levels": 1,
+        "total_levels": 8,
+        "score": 2.7777777777777777,
+        "actions": 98,
+        "per_level_actions": [
+          12,
+          86,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.3236716770002
+      },
+      "s5i5": {
+        "levels": 1,
+        "total_levels": 8,
+        "score": 0.2204148206925434,
+        "actions": 87,
+        "per_level_actions": [
+          71,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.594135489
+      },
+      "tr87": {
+        "levels": 0,
+        "total_levels": 6,
+        "score": 0.0,
+        "actions": 74,
+        "per_level_actions": [
+          74,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.2779939519996
+      },
+      "g50t": {
+        "levels": 0,
+        "total_levels": 7,
+        "score": 0.0,
+        "actions": 70,
+        "per_level_actions": [
+          70,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "gave_up",
+        "seconds": 1800.7587094779997
+      }
+    },
+    "v5.15": {
+      "sk48": {
+        "levels": 1,
+        "total_levels": 8,
+        "score": 2.7777777777777777,
+        "actions": 73,
+        "per_level_actions": [
+          55,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.9415530780002,
+        "state": "gave_up"
+      },
+      "tn36": {
+        "levels": 1,
+        "total_levels": 7,
+        "score": 3.571428571428571,
+        "actions": 111,
+        "per_level_actions": [
+          13,
+          98,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.5531805219998,
+        "state": "gave_up"
+      },
+      "m0r0": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 76,
+        "per_level_actions": [
+          19,
+          40,
+          17,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.8869585220004,
+        "state": "gave_up"
+      },
+      "dc22": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 111,
+        "per_level_actions": [
+          32,
+          70,
+          9,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.861419924,
+        "state": "gave_up"
+      },
+      "sc25": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 11.650822393239777,
+        "actions": 99,
+        "per_level_actions": [
+          94,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.4024207249995,
+        "state": "gave_up"
+      },
+      "sp80": {
+        "levels": 2,
+        "total_levels": 6,
+        "score": 14.285714285714285,
+        "actions": 33,
+        "per_level_actions": [
+          7,
+          26,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1810.508677029,
+        "state": "gave_up"
+      },
+      "sb26": {
+        "levels": 8,
+        "total_levels": 8,
+        "score": 99.75457524111508,
+        "actions": 146,
+        "per_level_actions": [
+          9,
+          29,
+          15,
+          15,
+          17,
+          19,
+          17,
+          25
+        ],
+        "seconds": 992.4985174820004,
+        "state": "won"
+      },
+      "s5i5": {
+        "levels": 2,
+        "total_levels": 8,
+        "score": 8.333333333333332,
+        "actions": 71,
+        "per_level_actions": [
+          19,
+          49,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.3440125890002,
+        "state": "gave_up"
+      },
+      "tr87": {
+        "levels": 5,
+        "total_levels": 6,
+        "score": 71.42857142857143,
+        "actions": 198,
+        "per_level_actions": [
+          25,
+          32,
+          28,
+          28,
+          44,
+          41
+        ],
+        "seconds": 1801.7278743030001,
+        "state": "gave_up"
+      },
+      "g50t": {
+        "levels": 2,
+        "total_levels": 7,
+        "score": 10.714285714285714,
+        "actions": 64,
+        "per_level_actions": [
+          33,
+          31,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 1800.2852943430003,
+        "state": "gave_up"
+      }
+    }
+  },
+  "v515_minus_v51_by_game": {
+    "sk48": {
+      "score": 0.0,
+      "levels": 0
+    },
+    "tn36": {
+      "score": 0.0,
+      "levels": 0
+    },
+    "m0r0": {
+      "score": 0.0,
+      "levels": 0
+    },
+    "dc22": {
+      "score": 0.7433035714285712,
+      "levels": 0
+    },
+    "sc25": {
+      "score": -35.968225225807835,
+      "levels": -2
+    },
+    "sp80": {
+      "score": 0.0,
+      "levels": 0
+    },
+    "sb26": {
+      "score": 5.6681778071797595,
+      "levels": 0
+    },
+    "s5i5": {
+      "score": 5.813807004283193,
+      "levels": 1
+    },
+    "tr87": {
+      "score": -28.57142857142857,
+      "levels": -1
+    },
+    "g50t": {
+      "score": 7.23270080344267,
+      "levels": 1
+    }
+  },
+  "latest_tool_audit": {
+    "v5.1": {
+      "error_calls_including_expected_prediction_stops": 59,
+      "error_final_lines": {
+        "TypeError: object of type 'int' has no len()": 9,
+        "KeyError: 0": 6,
+        "IndexError: tuple index out of range": 4,
+        "IndexError: string index out of range": 3,
+        "AttributeError: 'str' object has no attribute 'get'": 3,
+        "NameError: name 'globals' is not defined": 2,
+        "NameError: name 'labels' is not defined": 2,
+        "TypeError: string indices must be integers, not 'str'": 2,
+        "ValueError: too many values to unpack (expected 4)": 1,
+        "KeyError: 'action_trace'": 1,
+        "NameError: name 'LAB' is not defined": 1,
+        "AttributeError: '_LazyAnimation' object has no attribute 'frames'": 1,
+        "KeyError: -1": 1,
+        "StaleStateActionError: DOWN was not executed. The action immediately before it, DOWN, was a no-op - it produced no change inside the board area - so positions and paths computed since then may be wrong, which is why execution has been halted here. Re-read current_frame and last_action_call_result, work out why nothing moved, then act on what you find. (StaleStateActionError can be caught if a snippet has good reason to keep acting through no-ops.)": 1,
+        "ValueError: too many values to unpack (expected 5)": 1,
+        "ValueError: '(1, 0)' is not in list": 1,
+        "IndexError: list index out of range": 1,
+        "Python syntax error: closing parenthesis ')' does not match opening parenthesis '[' (<python_tool>, line 10)": 1,
+        "NameError: name 'open' is not defined": 1,
+        "StaleStateActionError: RIGHT was not executed. The action immediately before it, DOWN, was a no-op - it produced no change inside the board area - so positions and paths computed since then may be wrong, which is why execution has been halted here. Re-read current_frame and last_action_call_result, work out why nothing moved, then act on what you find. (StaleStateActionError can be caught if a snippet has good reason to keep acting through no-ops.)": 1,
+        "Tool timed out after 30s": 1,
+        "NameError: name 'SKY' is not defined": 1,
+        "NameError: name 'state5' is not defined": 1,
+        "python requires a non-empty `code` string.": 1,
+        "TypeError: 'bool' object is not iterable": 1,
+        "AttributeError: 'dict' object has no attribute 'colors'": 1,
+        "KeyError: 'colors'": 1,
+        "TypeError: 'FrameView' object is not subscriptable": 1,
+        "NameError: name 'Bk' is not defined": 1,
+        "ValueError: too many values to unpack (expected 2)": 1,
+        "TypeError: tuple indices must be integers or slices, not str": 1,
+        "NameError: name 'orbs' is not defined": 1,
+        "TerminalStateActionError: the previous action reported game_over. The level has been reset to its start, so the board you planned against is gone and this action was not executed. The next turn begins from the new state.": 1,
+        "NameError: name 'F' is not defined": 1,
+        "Python syntax error: Generator expression must be parenthesized (<python_tool>, line 13)": 1,
+        "Python syntax error: Generator expression must be parenthesized (<python_tool>, line 14)": 1
+      },
+      "evidence_reference_errors": 0,
+      "prediction_mismatch_stops": 0
+    },
+    "v5.15": {
+      "error_calls_including_expected_prediction_stops": 85,
+      "error_final_lines": {
+        "TypeError: object of type 'int' has no len()": 8,
+        "ValueError: EVIDENCE_FRAME_NOT_FOUND: use knowledge.current()[\"frame_id\"] or the before/after IDs from knowledge.events(); do not invent frame numbers.": 4,
+        "KeyError: 0": 3,
+        "NameError: name 'globals' is not defined": 3,
+        "TypeError: cannot unpack non-iterable NoneType object": 3,
+        "TypeError: 'NoneType' object is not subscriptable": 3,
+        "KeyError: 'pattern'": 2,
+        "AttributeError: 'dict' object has no attribute 'shape'": 2,
+        "TypeError: Knowledge.put() missing 2 required keyword-only arguments: 'evidence' and 'status'": 2,
+        "NameError: name 'open' is not defined": 2,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"SPACE\"}, \"tested\": 1, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"field\": \"gameplay_changed\", \"expected\": true, \"actual\": false}], \"boundary\": null}": 2,
+        "KeyError: 'grid'": 1,
+        "ValueError: checked_action requires a nonempty list of action dicts": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"MOUSE\", \"row\": 42, \"col\": 26}, \"tested\": 3, \"matched\": false, \"mismatch_count\": 3, \"mismatches\": [{\"cell\": [42, 26], \"expected\": \"w\", \"actual\": \"B\"}, {\"cell\": [42, 25], \"expected\": \"w\", \"actual\": \"B\"}, {\"cell\": [42, 27], \"expected\": \"w\", \"actual\": \"B\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"LEFT\"}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 3, \"mismatches\": [{\"cell\": [38, 8], \"expected\": \"N\", \"actual\": \"g\"}, {\"cell\": [38, 9], \"expected\": \"N\", \"actual\": \"g\"}, {\"cell\": [39, 8], \"expected\": \"N\", \"actual\": \"g\"}], \"boundary\": null}": 1,
+        "NameError: name 'tmatch' is not defined": 1,
+        "TypeError: string indices must be integers, not 'tuple'": 1,
+        "ValueError: EVIDENCE_EVENT_NOT_FOUND: E000001; query knowledge.events() for this game.": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"MOUSE\", \"row\": 33, \"col\": 40}, \"tested\": 3, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [33, 41], \"expected\": \"B\", \"actual\": \"W\"}], \"boundary\": null}": 1,
+        "NameError: name 'D' is not defined": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"MOUSE\", \"row\": 22, \"col\": 40}, \"tested\": 2, \"matched\": false, \"mismatch_count\": 2, \"mismatches\": [{\"cell\": [21, 39], \"expected\": \"W\", \"actual\": \"b\"}, {\"cell\": [24, 42], \"expected\": \"W\", \"actual\": \"b\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"MOUSE\", \"row\": 33, \"col\": 26}, \"tested\": 3, \"matched\": false, \"mismatch_count\": 3, \"mismatches\": [{\"cell\": [33, 25], \"expected\": \"w\", \"actual\": \"g\"}, {\"cell\": [33, 26], \"expected\": \"w\", \"actual\": \"g\"}, {\"cell\": [33, 27], \"expected\": \"w\", \"actual\": \"g\"}], \"boundary\": null}": 1,
+        "NameError: name 'pairs' is not defined": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"MOUSE\", \"row\": 33, \"col\": 23}, \"tested\": 3, \"matched\": false, \"mismatch_count\": 3, \"mismatches\": [{\"cell\": [33, 22], \"expected\": \"w\", \"actual\": \"B\"}, {\"cell\": [33, 23], \"expected\": \"w\", \"actual\": \"B\"}, {\"cell\": [33, 24], \"expected\": \"w\", \"actual\": \"B\"}], \"boundary\": null}": 1,
+        "TypeError: not all arguments converted during string formatting": 1,
+        "KeyError: 'y7'": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 6; remaining plan and snippet stopped; no retry. {\"step\": 6, \"action\": {\"action\": \"RIGHT\"}, \"tested\": 2, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [21, 46], \"expected\": \"w\", \"actual\": \"g\"}], \"boundary\": null}": 1,
+        "IndexError: list index out of range": 1,
+        "ValueError: min() iterable argument is empty": 1,
+        "TypeError: can only join an iterable": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 2; remaining plan and snippet stopped; no retry. {\"step\": 2, \"action\": {\"action\": \"MOUSE\", \"row\": 37, \"col\": 47}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [34, 8], \"expected\": \"b\", \"actual\": \"c\"}], \"boundary\": null}": 1,
+        "NameError: name 'EY' is not defined": 1,
+        "ValueError: too many values to unpack (expected 3)": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 9; remaining plan and snippet stopped; no retry. {\"step\": 9, \"action\": {\"action\": \"RIGHT\"}, \"tested\": 2, \"matched\": false, \"mismatch_count\": 2, \"mismatches\": [{\"cell\": [58, 26], \"expected\": \"W\", \"actual\": \"R\"}, {\"cell\": [59, 27], \"expected\": \"W\", \"actual\": \"R\"}], \"boundary\": null}": 1,
+        "KeyError: 'E000038'": 1,
+        "python requires a non-empty `code` string.": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"RIGHT\"}, \"tested\": 5, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [9, 39], \"expected\": \"R\", \"actual\": \"b\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"UP\"}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [27, 39], \"expected\": \"O\", \"actual\": \"R\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 11; remaining plan and snippet stopped; no retry. {\"step\": 11, \"action\": {\"action\": \"DOWN\"}, \"tested\": 2, \"matched\": false, \"mismatch_count\": 2, \"mismatches\": [{\"cell\": [38, 18], \"expected\": \"S\", \"actual\": \"B\"}, {\"cell\": [34, 42], \"expected\": \"S\", \"actual\": \"B\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"MOUSE\", \"row\": 57, \"col\": 35}, \"tested\": 2, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [31, 36], \"expected\": \"B\", \"actual\": \"N\"}], \"boundary\": null}": 1,
+        "AttributeError: 'list' object has no attribute 'shape'": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"UP\"}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 2, \"mismatches\": [{\"cell\": [19, 42], \"expected\": \"b\", \"actual\": \"S\"}, {\"cell\": [21, 39], \"expected\": \"S\", \"actual\": \"b\"}], \"boundary\": null}": 1,
+        "TypeError: 'int' object is not subscriptable": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 2; remaining plan and snippet stopped; no retry. {\"step\": 2, \"action\": {\"action\": \"MOUSE\", \"row\": 57, \"col\": 35}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [31, 36], \"expected\": \"B\", \"actual\": \"N\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"MOUSE\", \"row\": 57, \"col\": 13}, \"tested\": 8, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [41, 15], \"expected\": \"S\", \"actual\": \"G\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"MOUSE\", \"row\": 42, \"col\": 39}, \"tested\": 3, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [44, 39], \"expected\": \"w\", \"actual\": \"W\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 2; remaining plan and snippet stopped; no retry. {\"step\": 2, \"action\": {\"action\": \"MOUSE\", \"row\": 57, \"col\": 13}, \"tested\": 5, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [30, 21], \"expected\": \"G\", \"actual\": \"Y\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 2; remaining plan and snippet stopped; no retry. {\"step\": 2, \"action\": {\"action\": \"LEFT\"}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 4, \"mismatches\": [{\"cell\": [19, 39], \"expected\": \"b\", \"actual\": \"g\"}, {\"cell\": [22, 40], \"expected\": \"b\", \"actual\": \"g\"}, {\"cell\": [19, 41], \"expected\": \"S\", \"actual\": \"g\"}, {\"cell\": [22, 42], \"expected\": \"S\", \"actual\": \"g\"}], \"boundary\": null}": 1,
+        "TypeError: can only concatenate str (not \"int\") to str": 1,
+        "NameError: name 'defaultdict' is not defined": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"RIGHT\"}, \"tested\": 3, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [10, 22], \"expected\": \"b\", \"actual\": \"B\"}], \"boundary\": null}": 1,
+        "RuntimeError: ACTION_GATE_CLOSED: return observations to the model before acting again": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"LEFT\"}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 2, \"mismatches\": [{\"cell\": [16, 8], \"expected\": \"O\", \"actual\": \"b\"}, {\"cell\": [16, 20], \"expected\": \"b\", \"actual\": \"O\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 4; remaining plan and snippet stopped; no retry. {\"step\": 4, \"action\": {\"action\": \"LEFT\"}, \"tested\": 1, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"field\": \"gameplay_changed\", \"expected\": true, \"actual\": false}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 4; remaining plan and snippet stopped; no retry. {\"step\": 4, \"action\": {\"action\": \"UP\"}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 4, \"mismatches\": [{\"cell\": [12, 20], \"expected\": \"b\", \"actual\": \"O\"}, {\"cell\": [15, 31], \"expected\": \"b\", \"actual\": \"O\"}, {\"cell\": [16, 20], \"expected\": \"O\", \"actual\": \"b\"}, {\"cell\": [11, 20], \"expected\": \"O\", \"actual\": \"Y\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"MOUSE\", \"row\": 58, \"col\": 11}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 4, \"mismatches\": [{\"cell\": [16, 22], \"expected\": \"c\", \"actual\": \"G\"}, {\"cell\": [17, 22], \"expected\": \"c\", \"actual\": \"G\"}, {\"cell\": [16, 6], \"expected\": \"g\", \"actual\": \"c\"}, {\"cell\": [19, 9], \"expected\": \"g\", \"actual\": \"c\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"SPACE\"}, \"tested\": 6, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [1, 1], \"expected\": \"w\", \"actual\": \"g\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 4; remaining plan and snippet stopped; no retry. {\"step\": 4, \"action\": {\"action\": \"UP\"}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [27, 14], \"expected\": \"R\", \"actual\": \"W\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 9; remaining plan and snippet stopped; no retry. {\"step\": 9, \"action\": {\"action\": \"DOWN\"}, \"tested\": 4, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [39, 14], \"expected\": \"b\", \"actual\": \"g\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"RIGHT\"}, \"tested\": 3, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [23, 12], \"expected\": \"b\", \"actual\": \"B\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 2; remaining plan and snippet stopped; no retry. {\"step\": 2, \"action\": {\"action\": \"RIGHT\"}, \"tested\": 1, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [30, 38], \"expected\": \"S\", \"actual\": \"B\"}], \"boundary\": null}": 1,
+        "RuntimeError: PREDICTION_MISMATCH at step 1; remaining plan and snippet stopped; no retry. {\"step\": 1, \"action\": {\"action\": \"MOUSE\", \"row\": 48, \"col\": 50}, \"tested\": 6, \"matched\": false, \"mismatch_count\": 1, \"mismatches\": [{\"cell\": [28, 42], \"expected\": \"w\", \"actual\": \"r\"}], \"boundary\": null}": 1
+      },
+      "evidence_reference_errors": 5,
+      "prediction_mismatch_stops": 32
+    }
+  },
+  "prior_adoption_audit": "<LOCAL_PATH>/comparison.json",
+  "competition_submissions": 0,
+  "limitations": [
+    "One pass/version, different physical GPU hosts and launch times; no confidence interval or causal attribution.",
+    "Exposed public-game test scores, not official competition leaderboard scores.",
+    "Version changes combine prompts and runtime mechanisms; this is not a single-factor ablation."
+  ]
+}

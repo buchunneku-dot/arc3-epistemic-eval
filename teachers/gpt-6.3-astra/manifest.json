@@ -1,0 +1,20 @@
+{
+  "teacher_model": "gpt-6.3-astra",
+  "reasoning_effort": "max",
+  "reasoning_effort_source": "operator_reported",
+  "provenance_note": "Original artifact manifest did not record reasoning_effort; set to operator-reported max.",
+  "student_target": "qwen3.8-flash",
+  "blind_to_other_teachers": true,
+  "blind_to_heldout_games": true,
+  "prompt_delta_chars": 1231,
+  "artifact_sha256": "83f86b88d483fdb5de0ef8f6295980446bd258933e58318bf04cb2f68b090172",
+  "hardware": null,
+  "context_window": null,
+  "eval_seconds_per_job": null,
+  "split_hash": null,
+  "profile": null,
+  "solve_budget_seconds": null,
+  "wallclock_seconds": null,
+  "tokens": null,
+  "score": null
+}

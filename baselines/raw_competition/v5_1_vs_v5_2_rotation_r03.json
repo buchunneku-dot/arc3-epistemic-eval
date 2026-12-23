@@ -1,0 +1,1254 @@
+{
+  "reference_v5_1": {
+    "arm": "reference",
+    "repeat": 0,
+    "batch": 0,
+    "records": [
+      {
+        "game_id": "cn04-2fe56bfb",
+        "number_of_levels": 6,
+        "levels_completed": 0,
+        "state": "cancelled",
+        "score": 0.0,
+        "reported_score": 0.0,
+        "score_mismatch": false,
+        "actions": 20,
+        "actions_per_level": [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          29,
+          54,
+          85,
+          300,
+          208,
+          113
+        ],
+        "tokens": 46912,
+        "wallclock_seconds": 649.6720000000205,
+        "solver_note": "tokens=63485",
+        "source_arm": "reference",
+        "repeat": 0,
+        "batch": 0,
+        "incomplete": true,
+        "api_usage": {
+          "prompt_tokens": 863009,
+          "completion_tokens": 63485,
+          "total_tokens": 926494,
+          "cached_tokens": 781312
+        },
+        "api_requests": 21,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.546
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.469
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.891
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.609
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.39
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.109
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.937
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.438
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.782
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.734
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.985
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.11
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.188
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.015
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.39
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.031
+          },
+          {
+            "status": 200,
+            "header_seconds": 9.25
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.907
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.5
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.891
+          },
+          {
+            "status": 200,
+            "header_seconds": 10.219
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "317691c3fcb040a759ab283b8417602271cdc203ea85b3fb788e50480cd3602d",
+        "request_exceptions": [],
+        "action_audit": {
+          "executed": 20,
+          "no_ops": 0,
+          "deaths": 0,
+          "automatic": 0,
+          "actions_after_deadline": 0,
+          "deadline_epoch": 1793000479.2046194
+        },
+        "observation_memory": {
+          "events": 20,
+          "checkpoint_error": null
+        }
+      },
+      {
+        "game_id": "tn36-ef4dde99",
+        "number_of_levels": 7,
+        "levels_completed": 1,
+        "state": "cancelled",
+        "score": 3.571428571428571,
+        "reported_score": 3.571428571428571,
+        "score_mismatch": false,
+        "actions": 21,
+        "actions_per_level": [
+          18,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          32,
+          72,
+          26,
+          40,
+          30,
+          55,
+          62
+        ],
+        "tokens": 47757,
+        "wallclock_seconds": 646.1719999999914,
+        "solver_note": "tokens=53634",
+        "source_arm": "reference",
+        "repeat": 0,
+        "batch": 0,
+        "incomplete": true,
+        "api_usage": {
+          "prompt_tokens": 1476744,
+          "completion_tokens": 53634,
+          "total_tokens": 1530378,
+          "cached_tokens": 1381632
+        },
+        "api_requests": 32,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.859
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.296
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.656
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.359
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.813
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.422
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.079
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.094
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.391
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.625
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.141
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.344
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.438
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.172
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.453
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.719
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.547
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.906
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.985
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.25
+          },
+          {
+            "status": 200,
+            "header_seconds": 13.469
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.703
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.687
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.312
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.078
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.235
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.828
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.703
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.359
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.094
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.219
+          },
+          {
+            "status": 200,
+            "header_seconds": 11.11
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "4bdab88ccc2599c921b5b818d32434bd55b7632b022f6d2fff71f9c4e80e7dac",
+        "request_exceptions": [],
+        "action_audit": {
+          "executed": 21,
+          "no_ops": 8,
+          "deaths": 0,
+          "automatic": 0,
+          "actions_after_deadline": 0,
+          "deadline_epoch": 1793000479.2046194
+        },
+        "observation_memory": {
+          "events": 21,
+          "checkpoint_error": null
+        }
+      },
+      {
+        "game_id": "sb26-7fbdac44",
+        "number_of_levels": 8,
+        "levels_completed": 4,
+        "state": "cancelled",
+        "score": 23.2685211884318,
+        "reported_score": 23.2685211884318,
+        "score_mismatch": false,
+        "actions": 98,
+        "actions_per_level": [
+          9,
+          34,
+          17,
+          24,
+          14,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          18,
+          28,
+          18,
+          19,
+          31,
+          23,
+          58,
+          18
+        ],
+        "tokens": 42811,
+        "wallclock_seconds": 633.4840000000258,
+        "solver_note": "tokens=46404",
+        "source_arm": "reference",
+        "repeat": 0,
+        "batch": 0,
+        "incomplete": true,
+        "api_usage": {
+          "prompt_tokens": 2833654,
+          "completion_tokens": 46404,
+          "total_tokens": 2880058,
+          "cached_tokens": 2648576
+        },
+        "api_requests": 49,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.468
+          },
+          {
+            "status": 200,
+            "header_seconds": 0.828
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.875
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.25
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.719
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.453
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.516
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.718
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.219
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.25
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.594
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.141
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.657
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.281
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.516
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.766
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.531
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.718
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.015
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.093
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.718
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.593
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.5
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.188
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.25
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.062
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.156
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.625
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.032
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.313
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.156
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.671
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.781
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.156
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.5
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.36
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.516
+          },
+          {
+            "status": 200,
+            "header_seconds": 9.25
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.078
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.797
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.984
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.969
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.297
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.938
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.843
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.282
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.797
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.125
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.922
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "574fa5926be809255d9f56e7231e82cf578b6daf21d2e356c68613de05793bc2",
+        "request_exceptions": [],
+        "action_audit": {
+          "executed": 98,
+          "no_ops": 8,
+          "deaths": 0,
+          "automatic": 0,
+          "actions_after_deadline": 0,
+          "deadline_epoch": 1793000479.2046194
+        },
+        "observation_memory": {
+          "events": 98,
+          "checkpoint_error": null
+        }
+      }
+    ],
+    "ended_at_epoch": 1793000530.3420742
+  },
+  "candidate_v5_2": {
+    "arm": "candidate",
+    "repeat": 0,
+    "batch": 0,
+    "records": [
+      {
+        "game_id": "cn04-2fe56bfb",
+        "number_of_levels": 6,
+        "levels_completed": 1,
+        "state": "cancelled",
+        "score": 4.761904761904762,
+        "reported_score": 4.761904761904762,
+        "score_mismatch": false,
+        "actions": 15,
+        "actions_per_level": [
+          14,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          29,
+          54,
+          85,
+          300,
+          208,
+          113
+        ],
+        "tokens": 20107,
+        "wallclock_seconds": 610.5160000000033,
+        "solver_note": "tokens=47189",
+        "source_arm": "candidate",
+        "repeat": 0,
+        "batch": 0,
+        "incomplete": true,
+        "api_usage": {
+          "prompt_tokens": 1163324,
+          "completion_tokens": 47189,
+          "total_tokens": 1210513,
+          "cached_tokens": 1086720
+        },
+        "api_requests": 31,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.765
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.797
+          },
+          {
+            "status": 200,
+            "header_seconds": 0.812
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.922
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.359
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.875
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.39
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.485
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.546
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.703
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.859
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.422
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.609
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.953
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.015
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.672
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.469
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.89
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.516
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.219
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.672
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.766
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.188
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.594
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.328
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.437
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.656
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.313
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.797
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.109
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.907
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "317691c3fcb040a759ab283b8417602271cdc203ea85b3fb788e50480cd3602d",
+        "request_exceptions": [],
+        "action_audit": {
+          "executed": 15,
+          "no_ops": 0,
+          "deaths": 0,
+          "automatic": 0,
+          "actions_after_deadline": 0,
+          "deadline_epoch": 1793000479.2046194
+        },
+        "observation_memory": {
+          "events": 15,
+          "checkpoint_error": null
+        }
+      },
+      {
+        "game_id": "tn36-ef4dde99",
+        "number_of_levels": 7,
+        "levels_completed": 1,
+        "state": "cancelled",
+        "score": 3.571428571428571,
+        "reported_score": 3.571428571428571,
+        "score_mismatch": false,
+        "actions": 32,
+        "actions_per_level": [
+          18,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          32,
+          72,
+          26,
+          40,
+          30,
+          55,
+          62
+        ],
+        "tokens": 47064,
+        "wallclock_seconds": 604.8439999999828,
+        "solver_note": "tokens=51971",
+        "source_arm": "candidate",
+        "repeat": 0,
+        "batch": 0,
+        "incomplete": true,
+        "api_usage": {
+          "prompt_tokens": 1436898,
+          "completion_tokens": 51971,
+          "total_tokens": 1488869,
+          "cached_tokens": 1338368
+        },
+        "api_requests": 36,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.468
+          },
+          {
+            "status": 200,
+            "header_seconds": 0.719
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.172
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.312
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.765
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.5
+          },
+          {
+            "status": 200,
+            "header_seconds": 12.079
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.594
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.187
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.219
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.578
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.437
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.922
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.328
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.422
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.985
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.531
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.578
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.64
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.656
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.438
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.797
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.235
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.422
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.86
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.61
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.344
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.937
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.188
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.657
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.75
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.141
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.391
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.594
+          },
+          {
+            "status": 200,
+            "header_seconds": 10.172
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.625
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "4bdab88ccc2599c921b5b818d32434bd55b7632b022f6d2fff71f9c4e80e7dac",
+        "request_exceptions": [],
+        "action_audit": {
+          "executed": 32,
+          "no_ops": 13,
+          "deaths": 0,
+          "automatic": 0,
+          "actions_after_deadline": 0,
+          "deadline_epoch": 1793000479.2046194
+        },
+        "observation_memory": {
+          "events": 32,
+          "checkpoint_error": null
+        }
+      },
+      {
+        "game_id": "sb26-7fbdac44",
+        "number_of_levels": 8,
+        "levels_completed": 5,
+        "state": "cancelled",
+        "score": 41.66666666666667,
+        "reported_score": 41.66666666666667,
+        "score_mismatch": false,
+        "actions": 88,
+        "actions_per_level": [
+          9,
+          32,
+          15,
+          15,
+          17,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          18,
+          28,
+          18,
+          19,
+          31,
+          23,
+          58,
+          18
+        ],
+        "tokens": 38227,
+        "wallclock_seconds": 605.625,
+        "solver_note": "tokens=40181",
+        "source_arm": "candidate",
+        "repeat": 0,
+        "batch": 0,
+        "incomplete": true,
+        "api_usage": {
+          "prompt_tokens": 2332946,
+          "completion_tokens": 40181,
+          "total_tokens": 2373127,
+          "cached_tokens": 2222848
+        },
+        "api_requests": 47,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.406
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.0
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.563
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.109
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.188
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.578
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.156
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.5
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.469
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.875
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.453
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.797
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.828
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.89
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.312
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.734
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.188
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.093
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.453
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.359
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.078
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.891
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.672
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.906
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.953
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.485
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.547
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.031
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.688
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.344
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.656
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.235
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.703
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.39
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.438
+          },
+          {
+            "status": 200,
+            "header_seconds": 11.094
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.328
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.485
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.313
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.656
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.86
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.657
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.406
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.625
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.125
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.906
+          },
+          {
+            "status": 200,
+            "header_seconds": 9.906
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "574fa5926be809255d9f56e7231e82cf578b6daf21d2e356c68613de05793bc2",
+        "request_exceptions": [],
+        "action_audit": {
+          "executed": 88,
+          "no_ops": 2,
+          "deaths": 0,
+          "automatic": 0,
+          "actions_after_deadline": 0,
+          "deadline_epoch": 1793000479.2046194
+        },
+        "observation_memory": {
+          "events": 88,
+          "checkpoint_error": null
+        }
+      }
+    ],
+    "ended_at_epoch": 1793000491.3109906
+  }
+}

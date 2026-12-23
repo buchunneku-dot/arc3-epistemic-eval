@@ -1,0 +1,2764 @@
+{
+  "comparable": true,
+  "errors": [],
+  "records": [
+    {
+      "game_id": "ls20-9607627b",
+      "number_of_levels": 7,
+      "levels_completed": 1,
+      "state": "cancelled",
+      "score": 0.8169052119902782,
+      "reported_score": 0.8169052119902782,
+      "score_mismatch": false,
+      "actions": 121,
+      "actions_per_level": [
+        46,
+        75,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        22,
+        123,
+        73,
+        84,
+        96,
+        192,
+        186
+      ],
+      "tokens": 58703,
+      "wallclock_seconds": 927.2809999999881,
+      "solver_note": "tokens=73373",
+      "source_arm": "claude",
+      "api_usage": {
+        "prompt_tokens": 2300586,
+        "completion_tokens": 73373,
+        "total_tokens": 2373959,
+        "cached_tokens": 2134016
+      },
+      "api_requests": 44,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.547
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.094
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.188
+        },
+        {
+          "status": 200,
+          "header_seconds": 0.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.5
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.641
+        },
+        {
+          "status": 200,
+          "header_seconds": 14.579
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.234
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.828
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.532
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.532
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.671
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.203
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.266
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.422
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.828
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.875
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.14
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.547
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.516
+        },
+        {
+          "status": 200,
+          "header_seconds": 10.937
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.797
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.016
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.25
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.594
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.219
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.828
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.563
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.687
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.204
+        },
+        {
+          "status": 200,
+          "header_seconds": 7.0
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.156
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.281
+        },
+        {
+          "status": 200,
+          "header_seconds": 13.047
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.563
+        },
+        {
+          "status": 200,
+          "header_seconds": 27.735
+        },
+        {
+          "status": 200,
+          "header_seconds": 9.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 12.734
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.187
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.907
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.672
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "65ebc0a75978ff9975374b35afe08e3282d86610c20e1200881dd8589363c510",
+      "request_exceptions": [],
+      "experiment_deadline_reached": true,
+      "incomplete": true
+    },
+    {
+      "game_id": "dc22-fdcac232",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "cancelled",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 102,
+      "actions_per_level": [
+        102,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        59,
+        102,
+        67,
+        98,
+        324,
+        578
+      ],
+      "tokens": 73538,
+      "wallclock_seconds": 903.640000000014,
+      "solver_note": "tokens=77255",
+      "source_arm": "claude",
+      "api_usage": {
+        "prompt_tokens": 1758524,
+        "completion_tokens": 77255,
+        "total_tokens": 1835779,
+        "cached_tokens": 1589504
+      },
+      "api_requests": 34,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.688
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.234
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.782
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.406
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.094
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.719
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.203
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.547
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.766
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.032
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.344
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.641
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.062
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.75
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.531
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.016
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.406
+        },
+        {
+          "status": 200,
+          "header_seconds": 7.532
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.719
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.547
+        },
+        {
+          "status": 200,
+          "header_seconds": 13.704
+        },
+        {
+          "status": 200,
+          "header_seconds": 5.61
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.75
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.218
+        },
+        {
+          "status": 200,
+          "header_seconds": 11.219
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.688
+        },
+        {
+          "status": 200,
+          "header_seconds": 17.907
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.187
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.968
+        },
+        {
+          "status": 200,
+          "header_seconds": 14.812
+        },
+        {
+          "status": 200,
+          "header_seconds": 5.468
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.25
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "bbb3fdc06f84bcc9745af0159ca9da2e6da5ca259e2d65c3997407049625bfa9",
+      "request_exceptions": [],
+      "experiment_deadline_reached": true,
+      "incomplete": true
+    },
+    {
+      "game_id": "g50t-5849a774",
+      "number_of_levels": 7,
+      "levels_completed": 1,
+      "state": "cancelled",
+      "score": 3.571428571428571,
+      "reported_score": 3.571428571428571,
+      "score_mismatch": false,
+      "actions": 61,
+      "actions_per_level": [
+        59,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        78,
+        175,
+        179,
+        230,
+        96,
+        54,
+        67
+      ],
+      "tokens": 70215,
+      "wallclock_seconds": 904.6719999999914,
+      "solver_note": "tokens=71792",
+      "source_arm": "claude",
+      "api_usage": {
+        "prompt_tokens": 2248096,
+        "completion_tokens": 71792,
+        "total_tokens": 2319888,
+        "cached_tokens": 2087680
+      },
+      "api_requests": 37,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.641
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.703
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.421
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 0.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.765
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.469
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.515
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.359
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.484
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.5
+        },
+        {
+          "status": 200,
+          "header_seconds": 7.782
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.75
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.203
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.75
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.969
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.015
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.14
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.016
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 5.531
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.703
+        },
+        {
+          "status": 200,
+          "header_seconds": 9.469
+        },
+        {
+          "status": 200,
+          "header_seconds": 10.281
+        },
+        {
+          "status": 200,
+          "header_seconds": 14.234
+        },
+        {
+          "status": 200,
+          "header_seconds": 11.266
+        },
+        {
+          "status": 200,
+          "header_seconds": 11.735
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.11
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.578
+        },
+        {
+          "status": 200,
+          "header_seconds": 9.015
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 10.391
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.39
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.5
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.203
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.485
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.766
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "b9ef569eedf8948a10c67e7d56d3c128dabc9234bb461971dd5814ffcee03603",
+      "request_exceptions": [],
+      "experiment_deadline_reached": true,
+      "incomplete": true
+    },
+    {
+      "game_id": "ls20-9607627b",
+      "number_of_levels": 7,
+      "levels_completed": 2,
+      "state": "cancelled",
+      "score": 10.714285714285714,
+      "reported_score": 10.714285714285714,
+      "score_mismatch": false,
+      "actions": 120,
+      "actions_per_level": [
+        21,
+        99,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        22,
+        123,
+        73,
+        84,
+        96,
+        192,
+        186
+      ],
+      "tokens": 71038,
+      "wallclock_seconds": 905.7039999999979,
+      "solver_note": "tokens=73829",
+      "source_arm": "current",
+      "api_usage": {
+        "prompt_tokens": 2488258,
+        "completion_tokens": 73829,
+        "total_tokens": 2562087,
+        "cached_tokens": 2295040
+      },
+      "api_requests": 49,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.219
+        },
+        {
+          "status": 200,
+          "header_seconds": 0.75
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.422
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.469
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.406
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.266
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.156
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.828
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.797
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.203
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.766
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.704
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.344
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.296
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.75
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.906
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.688
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.203
+        },
+        {
+          "status": 200,
+          "header_seconds": 10.547
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.0
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.782
+        },
+        {
+          "status": 200,
+          "header_seconds": 7.875
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.391
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.234
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.062
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.797
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.86
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.969
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.015
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.922
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.594
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.703
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.078
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.109
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.75
+        },
+        {
+          "status": 200,
+          "header_seconds": 9.484
+        },
+        {
+          "status": 200,
+          "header_seconds": 12.828
+        },
+        {
+          "status": 200,
+          "header_seconds": 51.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.375
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.078
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.188
+        },
+        {
+          "status": 200,
+          "header_seconds": 5.703
+        },
+        {
+          "status": 200,
+          "header_seconds": 7.281
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.187
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.235
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.14
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.812
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.797
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "65ebc0a75978ff9975374b35afe08e3282d86610c20e1200881dd8589363c510",
+      "request_exceptions": [],
+      "experiment_deadline_reached": true,
+      "incomplete": true,
+      "observation_memory": {
+        "events": 120,
+        "checkpoint_error": null
+      }
+    },
+    {
+      "game_id": "dc22-fdcac232",
+      "number_of_levels": 6,
+      "levels_completed": 2,
+      "state": "cancelled",
+      "score": 14.285714285714285,
+      "reported_score": 14.285714285714285,
+      "score_mismatch": false,
+      "actions": 85,
+      "actions_per_level": [
+        35,
+        49,
+        1,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        59,
+        102,
+        67,
+        98,
+        324,
+        578
+      ],
+      "tokens": 64147,
+      "wallclock_seconds": 902.5620000000054,
+      "solver_note": "tokens=64783",
+      "source_arm": "current",
+      "api_usage": {
+        "prompt_tokens": 3893391,
+        "completion_tokens": 64783,
+        "total_tokens": 3958174,
+        "cached_tokens": 3671808
+      },
+      "api_requests": 59,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.406
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.187
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.25
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.094
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.109
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.281
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.469
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.094
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.407
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.359
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.985
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.985
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.281
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.75
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.265
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.235
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.797
+        },
+        {
+          "status": 200,
+          "header_seconds": 12.406
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.406
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.281
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.578
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.14
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.39
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.938
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.875
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.188
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.016
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.781
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.812
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.625
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.407
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.125
+        },
+        {
+          "status": 200,
+          "header_seconds": 10.125
+        },
+        {
+          "status": 200,
+          "header_seconds": 12.937
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.078
+        },
+        {
+          "status": 200,
+          "header_seconds": 9.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.093
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.469
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.36
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.14
+        },
+        {
+          "status": 200,
+          "header_seconds": 7.719
+        },
+        {
+          "status": 200,
+          "header_seconds": 11.781
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.125
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.062
+        },
+        {
+          "status": 200,
+          "header_seconds": 7.812
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.703
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.25
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.078
+        },
+        {
+          "status": 200,
+          "header_seconds": 7.594
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.766
+        },
+        {
+          "status": 200,
+          "header_seconds": 10.485
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.188
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.579
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.312
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.156
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.094
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.703
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.047
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "bbb3fdc06f84bcc9745af0159ca9da2e6da5ca259e2d65c3997407049625bfa9",
+      "request_exceptions": [],
+      "experiment_deadline_reached": true,
+      "incomplete": true,
+      "observation_memory": {
+        "events": 85,
+        "checkpoint_error": null
+      }
+    },
+    {
+      "game_id": "g50t-5849a774",
+      "number_of_levels": 7,
+      "levels_completed": 1,
+      "state": "cancelled",
+      "score": 3.571428571428571,
+      "reported_score": 3.571428571428571,
+      "score_mismatch": false,
+      "actions": 36,
+      "actions_per_level": [
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        78,
+        175,
+        179,
+        230,
+        96,
+        54,
+        67
+      ],
+      "tokens": 64596,
+      "wallclock_seconds": 950.859999999986,
+      "solver_note": "tokens=86675",
+      "source_arm": "current",
+      "api_usage": {
+        "prompt_tokens": 2251225,
+        "completion_tokens": 86675,
+        "total_tokens": 2337900,
+        "cached_tokens": 2057472
+      },
+      "api_requests": 41,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.578
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.016
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.281
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.422
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.047
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.438
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.782
+        },
+        {
+          "status": 200,
+          "header_seconds": 5.844
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.438
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.406
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.891
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.422
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.36
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.687
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.015
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.766
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.516
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.937
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.907
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.969
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.484
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.0
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.031
+        },
+        {
+          "status": 200,
+          "header_seconds": 10.812
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.328
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.922
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.344
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.594
+        },
+        {
+          "status": 200,
+          "header_seconds": 13.078
+        },
+        {
+          "status": 200,
+          "header_seconds": 15.093
+        },
+        {
+          "status": 200,
+          "header_seconds": 11.296
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.718
+        },
+        {
+          "status": 200,
+          "header_seconds": 7.0
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.921
+        },
+        {
+          "status": 200,
+          "header_seconds": 8.766
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.094
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.875
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.156
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.828
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.688
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "b9ef569eedf8948a10c67e7d56d3c128dabc9234bb461971dd5814ffcee03603",
+      "request_exceptions": [],
+      "experiment_deadline_reached": true,
+      "incomplete": true,
+      "observation_memory": {
+        "events": 36,
+        "checkpoint_error": null
+      }
+    }
+  ],
+  "stats": {
+    "claude": {
+      "trials": 3,
+      "mean_score": 1.4627779278062831,
+      "levels_completed": 2,
+      "games_completed": 0,
+      "actions": 284,
+      "api_requests": 115,
+      "api_usage": {
+        "prompt_tokens": 6307206,
+        "completion_tokens": 222420,
+        "total_tokens": 6529626,
+        "cached_tokens": 5811200
+      }
+    },
+    "current": {
+      "trials": 3,
+      "mean_score": 9.523809523809524,
+      "levels_completed": 5,
+      "games_completed": 0,
+      "actions": 241,
+      "api_requests": 149,
+      "api_usage": {
+        "prompt_tokens": 8632874,
+        "completion_tokens": 225287,
+        "total_tokens": 8858161,
+        "cached_tokens": 8024320
+      }
+    }
+  },
+  "per_game": [
+    {
+      "game": "ls20",
+      "claude": {
+        "game_id": "ls20-9607627b",
+        "number_of_levels": 7,
+        "levels_completed": 1,
+        "state": "cancelled",
+        "score": 0.8169052119902782,
+        "reported_score": 0.8169052119902782,
+        "score_mismatch": false,
+        "actions": 121,
+        "actions_per_level": [
+          46,
+          75,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          22,
+          123,
+          73,
+          84,
+          96,
+          192,
+          186
+        ],
+        "tokens": 58703,
+        "wallclock_seconds": 927.2809999999881,
+        "solver_note": "tokens=73373",
+        "source_arm": "claude",
+        "api_usage": {
+          "prompt_tokens": 2300586,
+          "completion_tokens": 73373,
+          "total_tokens": 2373959,
+          "cached_tokens": 2134016
+        },
+        "api_requests": 44,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.547
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.094
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.188
+          },
+          {
+            "status": 200,
+            "header_seconds": 0.953
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.5
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.953
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.641
+          },
+          {
+            "status": 200,
+            "header_seconds": 14.579
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.234
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.172
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.828
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.532
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.532
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.671
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.203
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.266
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.422
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.828
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.875
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.14
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.547
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.516
+          },
+          {
+            "status": 200,
+            "header_seconds": 10.937
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.797
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.016
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.25
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.594
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.453
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.219
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.828
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.563
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.687
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.204
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.0
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.156
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.281
+          },
+          {
+            "status": 200,
+            "header_seconds": 13.047
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.563
+          },
+          {
+            "status": 200,
+            "header_seconds": 27.735
+          },
+          {
+            "status": 200,
+            "header_seconds": 9.172
+          },
+          {
+            "status": 200,
+            "header_seconds": 12.734
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.187
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.907
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.672
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "65ebc0a75978ff9975374b35afe08e3282d86610c20e1200881dd8589363c510",
+        "request_exceptions": [],
+        "experiment_deadline_reached": true,
+        "incomplete": true
+      },
+      "current": {
+        "game_id": "ls20-9607627b",
+        "number_of_levels": 7,
+        "levels_completed": 2,
+        "state": "cancelled",
+        "score": 10.714285714285714,
+        "reported_score": 10.714285714285714,
+        "score_mismatch": false,
+        "actions": 120,
+        "actions_per_level": [
+          21,
+          99,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          22,
+          123,
+          73,
+          84,
+          96,
+          192,
+          186
+        ],
+        "tokens": 71038,
+        "wallclock_seconds": 905.7039999999979,
+        "solver_note": "tokens=73829",
+        "source_arm": "current",
+        "api_usage": {
+          "prompt_tokens": 2488258,
+          "completion_tokens": 73829,
+          "total_tokens": 2562087,
+          "cached_tokens": 2295040
+        },
+        "api_requests": 49,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.219
+          },
+          {
+            "status": 200,
+            "header_seconds": 0.75
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.422
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.469
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.406
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.266
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.156
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.828
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.797
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.203
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.766
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.704
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.344
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.296
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.75
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.906
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.688
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.203
+          },
+          {
+            "status": 200,
+            "header_seconds": 10.547
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.0
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.782
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.875
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.391
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.234
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.062
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.797
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.86
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.969
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.015
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.922
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.594
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.953
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.703
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.078
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.109
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.75
+          },
+          {
+            "status": 200,
+            "header_seconds": 9.484
+          },
+          {
+            "status": 200,
+            "header_seconds": 12.828
+          },
+          {
+            "status": 200,
+            "header_seconds": 51.172
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.375
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.078
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.188
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.703
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.281
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.187
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.235
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.14
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.812
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.797
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "65ebc0a75978ff9975374b35afe08e3282d86610c20e1200881dd8589363c510",
+        "request_exceptions": [],
+        "experiment_deadline_reached": true,
+        "incomplete": true,
+        "observation_memory": {
+          "events": 120,
+          "checkpoint_error": null
+        }
+      }
+    },
+    {
+      "game": "dc22",
+      "claude": {
+        "game_id": "dc22-fdcac232",
+        "number_of_levels": 6,
+        "levels_completed": 0,
+        "state": "cancelled",
+        "score": 0.0,
+        "reported_score": 0.0,
+        "score_mismatch": false,
+        "actions": 102,
+        "actions_per_level": [
+          102,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          59,
+          102,
+          67,
+          98,
+          324,
+          578
+        ],
+        "tokens": 73538,
+        "wallclock_seconds": 903.640000000014,
+        "solver_note": "tokens=77255",
+        "source_arm": "claude",
+        "api_usage": {
+          "prompt_tokens": 1758524,
+          "completion_tokens": 77255,
+          "total_tokens": 1835779,
+          "cached_tokens": 1589504
+        },
+        "api_requests": 34,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.688
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.234
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.782
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.406
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.094
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.719
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.203
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.547
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.766
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.172
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.032
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.344
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.641
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.062
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.75
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.531
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.016
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.406
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.532
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.719
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.547
+          },
+          {
+            "status": 200,
+            "header_seconds": 13.704
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.61
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.75
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.218
+          },
+          {
+            "status": 200,
+            "header_seconds": 11.219
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.688
+          },
+          {
+            "status": 200,
+            "header_seconds": 17.907
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.187
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.968
+          },
+          {
+            "status": 200,
+            "header_seconds": 14.812
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.468
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.172
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.25
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "bbb3fdc06f84bcc9745af0159ca9da2e6da5ca259e2d65c3997407049625bfa9",
+        "request_exceptions": [],
+        "experiment_deadline_reached": true,
+        "incomplete": true
+      },
+      "current": {
+        "game_id": "dc22-fdcac232",
+        "number_of_levels": 6,
+        "levels_completed": 2,
+        "state": "cancelled",
+        "score": 14.285714285714285,
+        "reported_score": 14.285714285714285,
+        "score_mismatch": false,
+        "actions": 85,
+        "actions_per_level": [
+          35,
+          49,
+          1,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          59,
+          102,
+          67,
+          98,
+          324,
+          578
+        ],
+        "tokens": 64147,
+        "wallclock_seconds": 902.5620000000054,
+        "solver_note": "tokens=64783",
+        "source_arm": "current",
+        "api_usage": {
+          "prompt_tokens": 3893391,
+          "completion_tokens": 64783,
+          "total_tokens": 3958174,
+          "cached_tokens": 3671808
+        },
+        "api_requests": 59,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.406
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.187
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.25
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.094
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.109
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.281
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.469
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.094
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.407
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.359
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.985
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.985
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.281
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.75
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.953
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.265
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.235
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.797
+          },
+          {
+            "status": 200,
+            "header_seconds": 12.406
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.406
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.281
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.578
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.14
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.39
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.938
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.875
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.188
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.016
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.781
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.812
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.625
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.407
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.125
+          },
+          {
+            "status": 200,
+            "header_seconds": 10.125
+          },
+          {
+            "status": 200,
+            "header_seconds": 12.937
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.078
+          },
+          {
+            "status": 200,
+            "header_seconds": 9.953
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.093
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.469
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.36
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.14
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.719
+          },
+          {
+            "status": 200,
+            "header_seconds": 11.781
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.125
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.062
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.812
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.703
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.25
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.078
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.594
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.766
+          },
+          {
+            "status": 200,
+            "header_seconds": 10.485
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.188
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.579
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.312
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.156
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.094
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.703
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.047
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "bbb3fdc06f84bcc9745af0159ca9da2e6da5ca259e2d65c3997407049625bfa9",
+        "request_exceptions": [],
+        "experiment_deadline_reached": true,
+        "incomplete": true,
+        "observation_memory": {
+          "events": 85,
+          "checkpoint_error": null
+        }
+      }
+    },
+    {
+      "game": "g50t",
+      "claude": {
+        "game_id": "g50t-5849a774",
+        "number_of_levels": 7,
+        "levels_completed": 1,
+        "state": "cancelled",
+        "score": 3.571428571428571,
+        "reported_score": 3.571428571428571,
+        "score_mismatch": false,
+        "actions": 61,
+        "actions_per_level": [
+          59,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          78,
+          175,
+          179,
+          230,
+          96,
+          54,
+          67
+        ],
+        "tokens": 70215,
+        "wallclock_seconds": 904.6719999999914,
+        "solver_note": "tokens=71792",
+        "source_arm": "claude",
+        "api_usage": {
+          "prompt_tokens": 2248096,
+          "completion_tokens": 71792,
+          "total_tokens": 2319888,
+          "cached_tokens": 2087680
+        },
+        "api_requests": 37,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.641
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.703
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.421
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.172
+          },
+          {
+            "status": 200,
+            "header_seconds": 0.953
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.765
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.469
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.515
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.359
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.484
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.5
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.782
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.75
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.203
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.75
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.969
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.015
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.14
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.016
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.953
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.531
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.703
+          },
+          {
+            "status": 200,
+            "header_seconds": 9.469
+          },
+          {
+            "status": 200,
+            "header_seconds": 10.281
+          },
+          {
+            "status": 200,
+            "header_seconds": 14.234
+          },
+          {
+            "status": 200,
+            "header_seconds": 11.266
+          },
+          {
+            "status": 200,
+            "header_seconds": 11.735
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.11
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.578
+          },
+          {
+            "status": 200,
+            "header_seconds": 9.015
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.453
+          },
+          {
+            "status": 200,
+            "header_seconds": 10.391
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.39
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.5
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.203
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.485
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.766
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "b9ef569eedf8948a10c67e7d56d3c128dabc9234bb461971dd5814ffcee03603",
+        "request_exceptions": [],
+        "experiment_deadline_reached": true,
+        "incomplete": true
+      },
+      "current": {
+        "game_id": "g50t-5849a774",
+        "number_of_levels": 7,
+        "levels_completed": 1,
+        "state": "cancelled",
+        "score": 3.571428571428571,
+        "reported_score": 3.571428571428571,
+        "score_mismatch": false,
+        "actions": 36,
+        "actions_per_level": [
+          36,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "baselines": [
+          78,
+          175,
+          179,
+          230,
+          96,
+          54,
+          67
+        ],
+        "tokens": 64596,
+        "wallclock_seconds": 950.859999999986,
+        "solver_note": "tokens=86675",
+        "source_arm": "current",
+        "api_usage": {
+          "prompt_tokens": 2251225,
+          "completion_tokens": 86675,
+          "total_tokens": 2337900,
+          "cached_tokens": 2057472
+        },
+        "api_requests": 41,
+        "api_http": [
+          {
+            "status": 200,
+            "header_seconds": 1.578
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.016
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.281
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.422
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.047
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.438
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.453
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.782
+          },
+          {
+            "status": 200,
+            "header_seconds": 5.844
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.438
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.406
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.891
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.422
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.36
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.687
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.015
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.766
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.516
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.937
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.907
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.969
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.484
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.0
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.031
+          },
+          {
+            "status": 200,
+            "header_seconds": 10.812
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.328
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.922
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.344
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.594
+          },
+          {
+            "status": 200,
+            "header_seconds": 13.078
+          },
+          {
+            "status": 200,
+            "header_seconds": 15.093
+          },
+          {
+            "status": 200,
+            "header_seconds": 11.296
+          },
+          {
+            "status": 200,
+            "header_seconds": 3.718
+          },
+          {
+            "status": 200,
+            "header_seconds": 7.0
+          },
+          {
+            "status": 200,
+            "header_seconds": 4.921
+          },
+          {
+            "status": 200,
+            "header_seconds": 8.766
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.094
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.875
+          },
+          {
+            "status": 200,
+            "header_seconds": 6.156
+          },
+          {
+            "status": 200,
+            "header_seconds": 1.828
+          },
+          {
+            "status": 200,
+            "header_seconds": 2.688
+          }
+        ],
+        "returned_models": [
+          "qwen3.8-flash"
+        ],
+        "context_started_empty": true,
+        "initial_frame_hash": "b9ef569eedf8948a10c67e7d56d3c128dabc9234bb461971dd5814ffcee03603",
+        "request_exceptions": [],
+        "experiment_deadline_reached": true,
+        "incomplete": true,
+        "observation_memory": {
+          "events": 36,
+          "checkpoint_error": null
+        }
+      }
+    }
+  ],
+  "scope": "30-minute maximum exposed-public API development comparison; unfinished games censored, one trial per arm/game; no hidden or medal forecast."
+}

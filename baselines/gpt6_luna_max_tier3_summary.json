@@ -1,0 +1,172 @@
+{
+  "model": "gpt-6-luna",
+  "api_mode": "responses",
+  "reasoning_effort": "max",
+  "teacher_reasoning_effort": "max (operator-reported; null in original manifests)",
+  "split": "eval",
+  "seed_limit": 5,
+  "max_turns": 3,
+  "max_output_tokens": 1536,
+  "arms": {
+    "raw": {
+      "prompt_delta_chars": 0,
+      "solved_pct": 100.0,
+      "grounded_pct": 100.0,
+      "adoption_pct": 0.0,
+      "zero_code_episodes": 0,
+      "total_calls": 20,
+      "total_tokens": 13848,
+      "wallclock_seconds": 70.52,
+      "by_task": {
+        "overlay_parse": {
+          "solved_pct": 100.0,
+          "grounded_pct": 100.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 0,
+          "avg_tokens": 801
+        },
+        "domain_narrow": {
+          "solved_pct": 100.0,
+          "grounded_pct": 100.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 0,
+          "avg_tokens": 781
+        },
+        "persist_recover": {
+          "solved_pct": 100.0,
+          "grounded_pct": 100.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 0,
+          "avg_tokens": 743
+        },
+        "residual_override": {
+          "solved_pct": 100.0,
+          "grounded_pct": 100.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 0,
+          "avg_tokens": 444
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "prompt_delta_chars": 1230,
+      "solved_pct": 65.0,
+      "grounded_pct": 85.0,
+      "adoption_pct": 53.8,
+      "zero_code_episodes": 7,
+      "total_calls": 13,
+      "total_tokens": 104079,
+      "wallclock_seconds": 394.16,
+      "by_task": {
+        "overlay_parse": {
+          "solved_pct": 80.0,
+          "grounded_pct": 80.0,
+          "adoption_pct": 75.0,
+          "zero_code_episodes": 1,
+          "avg_tokens": 4611
+        },
+        "domain_narrow": {
+          "solved_pct": 80.0,
+          "grounded_pct": 80.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 1,
+          "avg_tokens": 5093
+        },
+        "persist_recover": {
+          "solved_pct": 20.0,
+          "grounded_pct": 100.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 4,
+          "avg_tokens": 6181
+        },
+        "residual_override": {
+          "solved_pct": 80.0,
+          "grounded_pct": 80.0,
+          "adoption_pct": 100.0,
+          "zero_code_episodes": 1,
+          "avg_tokens": 4932
+        }
+      }
+    },
+    "gpt-6.2-astra": {
+      "prompt_delta_chars": 1095,
+      "solved_pct": 35.0,
+      "grounded_pct": 55.0,
+      "adoption_pct": 0.0,
+      "zero_code_episodes": 14,
+      "total_calls": 6,
+      "total_tokens": 106734,
+      "wallclock_seconds": 427.17,
+      "by_task": {
+        "overlay_parse": {
+          "solved_pct": 100.0,
+          "grounded_pct": 100.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 0,
+          "avg_tokens": 2150
+        },
+        "domain_narrow": {
+          "solved_pct": 20.0,
+          "grounded_pct": 20.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 4,
+          "avg_tokens": 6456
+        },
+        "persist_recover": {
+          "solved_pct": 20.0,
+          "grounded_pct": 100.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 5,
+          "avg_tokens": 6206
+        },
+        "residual_override": {
+          "solved_pct": 0.0,
+          "grounded_pct": 0.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 5,
+          "avg_tokens": 6535
+        }
+      }
+    },
+    "gpt-6-astra": {
+      "prompt_delta_chars": 1365,
+      "solved_pct": 70.0,
+      "grounded_pct": 90.0,
+      "adoption_pct": 87.5,
+      "zero_code_episodes": 6,
+      "total_calls": 16,
+      "total_tokens": 81981,
+      "wallclock_seconds": 297.22,
+      "by_task": {
+        "overlay_parse": {
+          "solved_pct": 100.0,
+          "grounded_pct": 100.0,
+          "adoption_pct": 100.0,
+          "zero_code_episodes": 0,
+          "avg_tokens": 1441
+        },
+        "domain_narrow": {
+          "solved_pct": 80.0,
+          "grounded_pct": 80.0,
+          "adoption_pct": 100.0,
+          "zero_code_episodes": 1,
+          "avg_tokens": 3528
+        },
+        "persist_recover": {
+          "solved_pct": 20.0,
+          "grounded_pct": 100.0,
+          "adoption_pct": 0.0,
+          "zero_code_episodes": 5,
+          "avg_tokens": 6428
+        },
+        "residual_override": {
+          "solved_pct": 80.0,
+          "grounded_pct": 80.0,
+          "adoption_pct": 71.4,
+          "zero_code_episodes": 0,
+          "avg_tokens": 4999
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "status": "finished",
+  "comparable_checks_passed": true,
+  "errors": [],
+  "games": [
+    {
+      "game": "ft09",
+      "baseline_score": 100.0,
+      "candidate_score": 47.61904761904761,
+      "baseline_levels": 6,
+      "candidate_levels": 4,
+      "total_levels": 6,
+      "baseline_actions": 90,
+      "candidate_actions": 88,
+      "state": "gave_up"
+    },
+    {
+      "game": "lp85",
+      "baseline_score": 72.07789016271919,
+      "candidate_score": 100.0,
+      "baseline_levels": 7,
+      "candidate_levels": 8,
+      "total_levels": 8,
+      "baseline_actions": 213,
+      "candidate_actions": 159,
+      "state": "won"
+    },
+    {
+      "game": "vc33",
+      "baseline_score": 75.0,
+      "candidate_score": 26.25058823529412,
+      "baseline_levels": 6,
+      "candidate_levels": 4,
+      "total_levels": 7,
+      "baseline_actions": 194,
+      "candidate_actions": 170,
+      "state": "gave_up"
+    }
+  ],
+  "baseline_mean": 82.3592967209064,
+  "candidate_mean": 57.95654528478058,
+  "baseline_levels": 19,
+  "candidate_levels": 16,
+  "competition_submissions": 0,
+  "baseline_rerun": false,
+  "limitation": "Three exposed public games; historical sequential runs, no stable improvement or hidden-score claim.",
+  "mean_delta": -24.40275143612582,
+  "skill_adoption": [
+    {
+      "game": "ft09",
+      "python_calls": 95,
+      "python_calls_containing_read_skill": 0,
+      "calls": []
+    },
+    {
+      "game": "lp85",
+      "python_calls": 99,
+      "python_calls_containing_read_skill": 0,
+      "calls": []
+    },
+    {
+      "game": "vc33",
+      "python_calls": 91,
+      "python_calls_containing_read_skill": 0,
+      "calls": []
+    }
+  ],
+  "interpretation": "Do not promote v5.6: this historical run regressed overall. No executed Python call referenced read_skill; full-card use was not demonstrated."
+}

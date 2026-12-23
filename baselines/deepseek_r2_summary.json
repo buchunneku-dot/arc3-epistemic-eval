@@ -1,0 +1,149 @@
+{
+  "status": "pilot_example",
+  "student_model": "deepseek-flash",
+  "student_reasoning_effort": "api_default",
+  "teacher_reasoning_effort": "max (operator-reported; null in original manifests)",
+  "temperature": 0.0,
+  "max_tokens": 1536,
+  "max_turns": 3,
+  "split": "eval",
+  "seed_limit": 5,
+  "arms": {
+    "raw": {
+      "model": "deepseek-flash",
+      "split": "eval",
+      "seed_limit": 5,
+      "max_turns": 3,
+      "prompt_delta_chars": 0,
+      "adoption_rate": 0.0,
+      "overall_grounded_rate": 1.0,
+      "overall_solved_rate": 0.95,
+      "total_tokens": 22388,
+      "wallclock_seconds": 48.5,
+      "by_task": {
+        "overlay_parse": {
+          "solved_rate": 1.0,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.0
+        },
+        "domain_narrow": {
+          "solved_rate": 1.0,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.0
+        },
+        "persist_recover": {
+          "solved_rate": 0.8,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.0
+        },
+        "residual_override": {
+          "solved_rate": 1.0,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.0
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "model": "deepseek-flash",
+      "split": "eval",
+      "seed_limit": 5,
+      "max_turns": 3,
+      "prompt_delta_chars": 1230,
+      "adoption_rate": 0.1579,
+      "overall_grounded_rate": 1.0,
+      "overall_solved_rate": 0.95,
+      "total_tokens": 43985,
+      "wallclock_seconds": 105.36,
+      "by_task": {
+        "overlay_parse": {
+          "solved_rate": 1.0,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.4
+        },
+        "domain_narrow": {
+          "solved_rate": 1.0,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.2
+        },
+        "persist_recover": {
+          "solved_rate": 0.8,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.0
+        },
+        "residual_override": {
+          "solved_rate": 1.0,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.0
+        }
+      }
+    },
+    "gpt-6.2-astra": {
+      "model": "deepseek-flash",
+      "split": "eval",
+      "seed_limit": 5,
+      "max_turns": 3,
+      "prompt_delta_chars": 1095,
+      "adoption_rate": 0.6786,
+      "overall_grounded_rate": 1.0,
+      "overall_solved_rate": 0.8,
+      "total_tokens": 63533,
+      "wallclock_seconds": 105.58,
+      "by_task": {
+        "overlay_parse": {
+          "solved_rate": 1.0,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.4
+        },
+        "domain_narrow": {
+          "solved_rate": 1.0,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.0
+        },
+        "persist_recover": {
+          "solved_rate": 0.2,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.9231
+        },
+        "residual_override": {
+          "solved_rate": 1.0,
+          "grounded_rate": 1.0,
+          "adoption_rate": 1.0
+        }
+      }
+    },
+    "gpt-6-astra": {
+      "model": "deepseek-flash",
+      "split": "eval",
+      "seed_limit": 5,
+      "max_turns": 3,
+      "prompt_delta_chars": 1365,
+      "adoption_rate": 0.697,
+      "overall_grounded_rate": 0.75,
+      "overall_solved_rate": 0.7,
+      "total_tokens": 49858,
+      "wallclock_seconds": 81.0,
+      "by_task": {
+        "overlay_parse": {
+          "solved_rate": 0.8,
+          "grounded_rate": 0.8,
+          "adoption_rate": 0.8889
+        },
+        "domain_narrow": {
+          "solved_rate": 0.8,
+          "grounded_rate": 0.8,
+          "adoption_rate": 0.8889
+        },
+        "persist_recover": {
+          "solved_rate": 0.8,
+          "grounded_rate": 1.0,
+          "adoption_rate": 0.0
+        },
+        "residual_override": {
+          "solved_rate": 0.4,
+          "grounded_rate": 0.4,
+          "adoption_rate": 0.875
+        }
+      }
+    }
+  }
+}

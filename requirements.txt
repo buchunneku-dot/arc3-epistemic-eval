@@ -1,0 +1,6 @@
+# Minimum local test dependency (stdlib-only evaluator).
+pytest>=8.0
+
+# Optional: install the official ARC-AGI-3 SDK (arc-agi / arcengine)
+# separately from its official distribution to enable full scorer parity
+# testing and live environment probes.

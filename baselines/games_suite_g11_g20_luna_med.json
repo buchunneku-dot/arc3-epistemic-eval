@@ -1,0 +1,499 @@
+{
+  "suite": "games_suite",
+  "games": [
+    "g11",
+    "g12",
+    "g13",
+    "g14",
+    "g15",
+    "g16",
+    "g17",
+    "g18",
+    "g19",
+    "g20"
+  ],
+  "seed": 1000,
+  "model": "gpt-6-luna",
+  "api_mode": "responses",
+  "reasoning_effort": "medium",
+  "mode": "python",
+  "max_decisions": 40,
+  "max_actions": 96,
+  "max_tokens": 4096,
+  "solver_mean_score": 100.0,
+  "random_mean_score": 0.0,
+  "arms": {
+    "raw": {
+      "prompt_delta_chars": 0,
+      "mean_score": 0.0,
+      "levels_completed": 0,
+      "mean_actions": 16.1,
+      "total_actions": 161,
+      "code_calls": 400,
+      "adopted_calls": 0,
+      "adoption_pct": 0.0,
+      "truncated_turns": 0,
+      "decisions": 400,
+      "empty_parse_turns": 0,
+      "total_tokens": 1379182,
+      "total_reasoning_tokens": 174963,
+      "wallclock_seconds": 481.11,
+      "per_game": [
+        {
+          "game_id": "g11",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 21,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 121417,
+          "reasoning_tokens": 13224
+        },
+        {
+          "game_id": "g12",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 12,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 163749,
+          "reasoning_tokens": 15827
+        },
+        {
+          "game_id": "g13",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 17,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 161228,
+          "reasoning_tokens": 34118
+        },
+        {
+          "game_id": "g14",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 18,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 138128,
+          "reasoning_tokens": 16091
+        },
+        {
+          "game_id": "g15",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 21,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 145219,
+          "reasoning_tokens": 17282
+        },
+        {
+          "game_id": "g16",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 9,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 148712,
+          "reasoning_tokens": 16345
+        },
+        {
+          "game_id": "g17",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 16,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 122056,
+          "reasoning_tokens": 15510
+        },
+        {
+          "game_id": "g18",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 15,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 129078,
+          "reasoning_tokens": 17298
+        },
+        {
+          "game_id": "g19",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 15,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 119484,
+          "reasoning_tokens": 16008
+        },
+        {
+          "game_id": "g20",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 17,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 130111,
+          "reasoning_tokens": 13260
+        }
+      ]
+    },
+    "gpt-6.3-astra": {
+      "prompt_delta_chars": 1230,
+      "mean_score": 0.0,
+      "levels_completed": 0,
+      "mean_actions": 17.3,
+      "total_actions": 173,
+      "code_calls": 400,
+      "adopted_calls": 0,
+      "adoption_pct": 0.0,
+      "truncated_turns": 0,
+      "decisions": 400,
+      "empty_parse_turns": 0,
+      "total_tokens": 1539342,
+      "total_reasoning_tokens": 187186,
+      "wallclock_seconds": 449.38,
+      "per_game": [
+        {
+          "game_id": "g11",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 17,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 157979,
+          "reasoning_tokens": 18531
+        },
+        {
+          "game_id": "g12",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 13,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 180451,
+          "reasoning_tokens": 26239
+        },
+        {
+          "game_id": "g13",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 13,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 192650,
+          "reasoning_tokens": 27298
+        },
+        {
+          "game_id": "g14",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 12,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 137552,
+          "reasoning_tokens": 16578
+        },
+        {
+          "game_id": "g15",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 17,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 153545,
+          "reasoning_tokens": 14658
+        },
+        {
+          "game_id": "g16",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 12,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 151482,
+          "reasoning_tokens": 17409
+        },
+        {
+          "game_id": "g17",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 12,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 146378,
+          "reasoning_tokens": 17128
+        },
+        {
+          "game_id": "g18",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 20,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 153585,
+          "reasoning_tokens": 19803
+        },
+        {
+          "game_id": "g19",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 41,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 128315,
+          "reasoning_tokens": 15774
+        },
+        {
+          "game_id": "g20",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 16,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 137405,
+          "reasoning_tokens": 13768
+        }
+      ]
+    },
+    "gpt-6.2-astra": {
+      "prompt_delta_chars": 1095,
+      "mean_score": 0.0,
+      "levels_completed": 0,
+      "mean_actions": 16.5,
+      "total_actions": 165,
+      "code_calls": 400,
+      "adopted_calls": 6,
+      "adoption_pct": 1.5,
+      "truncated_turns": 0,
+      "decisions": 400,
+      "empty_parse_turns": 0,
+      "total_tokens": 1545056,
+      "total_reasoning_tokens": 198658,
+      "wallclock_seconds": 494.03,
+      "per_game": [
+        {
+          "game_id": "g11",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 13,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 155186,
+          "reasoning_tokens": 14853
+        },
+        {
+          "game_id": "g12",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 17,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 178292,
+          "reasoning_tokens": 20648
+        },
+        {
+          "game_id": "g13",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 15,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 159750,
+          "reasoning_tokens": 30886
+        },
+        {
+          "game_id": "g14",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 13,
+          "adopted_calls": 3,
+          "code_calls": 40,
+          "tokens": 155522,
+          "reasoning_tokens": 22599
+        },
+        {
+          "game_id": "g15",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 16,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 136561,
+          "reasoning_tokens": 14662
+        },
+        {
+          "game_id": "g16",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 13,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 151469,
+          "reasoning_tokens": 21261
+        },
+        {
+          "game_id": "g17",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 18,
+          "adopted_calls": 2,
+          "code_calls": 40,
+          "tokens": 146846,
+          "reasoning_tokens": 16480
+        },
+        {
+          "game_id": "g18",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 26,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 158956,
+          "reasoning_tokens": 17962
+        },
+        {
+          "game_id": "g19",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 25,
+          "adopted_calls": 0,
+          "code_calls": 40,
+          "tokens": 153552,
+          "reasoning_tokens": 21935
+        },
+        {
+          "game_id": "g20",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 9,
+          "adopted_calls": 1,
+          "code_calls": 40,
+          "tokens": 148922,
+          "reasoning_tokens": 17372
+        }
+      ]
+    },
+    "gpt-6-astra": {
+      "prompt_delta_chars": 1365,
+      "mean_score": 0.0,
+      "levels_completed": 0,
+      "mean_actions": 7.3,
+      "total_actions": 73,
+      "code_calls": 400,
+      "adopted_calls": 77,
+      "adoption_pct": 19.2,
+      "truncated_turns": 0,
+      "decisions": 400,
+      "empty_parse_turns": 0,
+      "total_tokens": 1671890,
+      "total_reasoning_tokens": 164068,
+      "wallclock_seconds": 427.94,
+      "per_game": [
+        {
+          "game_id": "g11",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 18,
+          "adopted_calls": 1,
+          "code_calls": 40,
+          "tokens": 173542,
+          "reasoning_tokens": 20491
+        },
+        {
+          "game_id": "g12",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 2,
+          "adopted_calls": 9,
+          "code_calls": 40,
+          "tokens": 188480,
+          "reasoning_tokens": 13802
+        },
+        {
+          "game_id": "g13",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 4,
+          "adopted_calls": 8,
+          "code_calls": 40,
+          "tokens": 174305,
+          "reasoning_tokens": 18887
+        },
+        {
+          "game_id": "g14",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 4,
+          "adopted_calls": 8,
+          "code_calls": 40,
+          "tokens": 165511,
+          "reasoning_tokens": 12665
+        },
+        {
+          "game_id": "g15",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 10,
+          "adopted_calls": 6,
+          "code_calls": 40,
+          "tokens": 152837,
+          "reasoning_tokens": 15371
+        },
+        {
+          "game_id": "g16",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 4,
+          "adopted_calls": 15,
+          "code_calls": 40,
+          "tokens": 181774,
+          "reasoning_tokens": 15599
+        },
+        {
+          "game_id": "g17",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 5,
+          "adopted_calls": 10,
+          "code_calls": 40,
+          "tokens": 179010,
+          "reasoning_tokens": 20615
+        },
+        {
+          "game_id": "g18",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 10,
+          "adopted_calls": 8,
+          "code_calls": 40,
+          "tokens": 155598,
+          "reasoning_tokens": 16470
+        },
+        {
+          "game_id": "g19",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 13,
+          "adopted_calls": 4,
+          "code_calls": 40,
+          "tokens": 147203,
+          "reasoning_tokens": 19811
+        },
+        {
+          "game_id": "g20",
+          "score": 0.0,
+          "levels": 0,
+          "actions": 3,
+          "adopted_calls": 8,
+          "code_calls": 40,
+          "tokens": 153630,
+          "reasoning_tokens": 10357
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2925 @@
+{
+  "complete": true,
+  "comparable": true,
+  "errors": [],
+  "records_count": 24,
+  "means": {
+    "claude": 1.693836198683844,
+    "current": 1.2529968584656084
+  },
+  "per_game": [
+    {
+      "game": "ft09",
+      "claude": {
+        "scores": [
+          14.285714285714285,
+          0.0
+        ],
+        "levels": [
+          2,
+          0
+        ],
+        "actions": [
+          11,
+          7
+        ],
+        "output_tokens": [
+          12210,
+          12000
+        ]
+      },
+      "current": {
+        "scores": [
+          4.761904761904762,
+          0.0
+        ],
+        "levels": [
+          1,
+          0
+        ],
+        "actions": [
+          4,
+          5
+        ],
+        "output_tokens": [
+          12100,
+          12000
+        ]
+      },
+      "delta": -4.761904761904761
+    },
+    {
+      "game": "lp85",
+      "claude": {
+        "scores": [
+          2.7777777777777777,
+          2.7777777777777777
+        ],
+        "levels": [
+          1,
+          1
+        ],
+        "actions": [
+          7,
+          13
+        ],
+        "output_tokens": [
+          14095,
+          12000
+        ]
+      },
+      "current": {
+        "scores": [
+          2.7777777777777777,
+          0.0
+        ],
+        "levels": [
+          1,
+          0
+        ],
+        "actions": [
+          6,
+          4
+        ],
+        "output_tokens": [
+          12074,
+          12000
+        ]
+      },
+      "delta": -1.3888888888888888
+    },
+    {
+      "game": "vc33",
+      "claude": {
+        "scores": [
+          0.484764542936288,
+          0.0
+        ],
+        "levels": [
+          1,
+          0
+        ],
+        "actions": [
+          23,
+          7
+        ],
+        "output_tokens": [
+          13822,
+          12000
+        ]
+      },
+      "current": {
+        "scores": [
+          2.734375,
+          0.0
+        ],
+        "levels": [
+          1,
+          0
+        ],
+        "actions": [
+          11,
+          5
+        ],
+        "output_tokens": [
+          15187,
+          12000
+        ]
+      },
+      "delta": 1.124805228531856
+    },
+    {
+      "game": "m0r0",
+      "claude": {
+        "scores": [
+          0.0,
+          0.0
+        ],
+        "levels": [
+          0,
+          0
+        ],
+        "actions": [
+          3,
+          11
+        ],
+        "output_tokens": [
+          12000,
+          12000
+        ]
+      },
+      "current": {
+        "scores": [
+          0.0,
+          0.0
+        ],
+        "levels": [
+          0,
+          0
+        ],
+        "actions": [
+          6,
+          10
+        ],
+        "output_tokens": [
+          12000,
+          12000
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "game": "sc25",
+      "claude": {
+        "scores": [
+          0.0,
+          0.0
+        ],
+        "levels": [
+          0,
+          0
+        ],
+        "actions": [
+          13,
+          18
+        ],
+        "output_tokens": [
+          12000,
+          12000
+        ]
+      },
+      "current": {
+        "scores": [
+          0.0,
+          0.0
+        ],
+        "levels": [
+          0,
+          0
+        ],
+        "actions": [
+          12,
+          20
+        ],
+        "output_tokens": [
+          12000,
+          12000
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "game": "r11l",
+      "claude": {
+        "scores": [
+          0.0,
+          0.0
+        ],
+        "levels": [
+          0,
+          0
+        ],
+        "actions": [
+          4,
+          3
+        ],
+        "output_tokens": [
+          12000,
+          12000
+        ]
+      },
+      "current": {
+        "scores": [
+          0.0,
+          4.761904761904762
+        ],
+        "levels": [
+          0,
+          1
+        ],
+        "actions": [
+          4,
+          7
+        ],
+        "output_tokens": [
+          12000,
+          12000
+        ]
+      },
+      "delta": 2.380952380952381
+    }
+  ],
+  "records": [
+    {
+      "game_id": "ft09-0d8bbf25",
+      "number_of_levels": 6,
+      "levels_completed": 2,
+      "state": "gave_up",
+      "score": 14.285714285714285,
+      "reported_score": 14.285714285714285,
+      "score_mismatch": false,
+      "actions": 11,
+      "actions_per_level": [
+        4,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        43,
+        12,
+        23,
+        28,
+        65,
+        37
+      ],
+      "tokens": 10844,
+      "wallclock_seconds": 191.96900000001187,
+      "solver_note": "tokens=12210",
+      "api_usage": {
+        "prompt_tokens": 212769,
+        "completion_tokens": 12210,
+        "total_tokens": 224979,
+        "cached_tokens": 187136
+      },
+      "api_requests": 12,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.437
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.562
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.36
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.375
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.25
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.141
+        },
+        {
+          "status": 200,
+          "header_seconds": 10.531
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.766
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.062
+        },
+        {
+          "status": 200,
+          "header_seconds": 7.313
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.766
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.391
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "4cbcde312086a880f1c56728c4a38d20b8ec3609705f95c394d71523997e829f",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 0,
+      "request_exceptions": [],
+      "prefix_recovery": {
+        "verified": true,
+        "model_calls": 0,
+        "new_gameplay_trials": 0,
+        "original_game_record_sha256": "beaaa7073bfd57148d560ca7c28de8fff7107982cb8101c2ece85c5d4f50d71c",
+        "original_api_usage_sha256": "15b1833e115f477476faa0132e82d08d6b015363a7a4c00ab6b1d5d6490b2165",
+        "output_before_last_response": 11044,
+        "actual_output_tokens": 12210,
+        "output_exceeding_budget_discarded": 210,
+        "action_token_cumulative_max": 10844,
+        "all_executed_actions_before_terminal_response": true,
+        "all_executed_actions_within_time_budget": true,
+        "initial_frame_equal": true,
+        "cpu_replay_score": 14.285714285714285,
+        "cpu_replay_actions_per_level": [
+          4,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interpretation": "Score of the verified executed prefix at 12000 generated tokens. Terminal incomplete/over-budget response made no real game actions. Actual API cost remains unchanged."
+      },
+      "effective_output_budget": 12000,
+      "source_job": "<LOCAL_PATH>/claude"
+    },
+    {
+      "game_id": "lp85-305b61c3",
+      "number_of_levels": 8,
+      "levels_completed": 1,
+      "state": "gave_up",
+      "score": 2.7777777777777777,
+      "reported_score": 2.7777777777777777,
+      "score_mismatch": false,
+      "actions": 7,
+      "actions_per_level": [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        17,
+        38,
+        31,
+        16,
+        41,
+        60,
+        26,
+        159
+      ],
+      "tokens": 9303,
+      "wallclock_seconds": 189.36000000001513,
+      "solver_note": "tokens=14095",
+      "api_usage": {
+        "prompt_tokens": 155212,
+        "completion_tokens": 14095,
+        "total_tokens": 169307,
+        "cached_tokens": 132608
+      },
+      "api_requests": 10,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.515
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.188
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.671
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.609
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.968
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.781
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.719
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.672
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.141
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "4997fa890beb0f982d16d97aec2a39c8cf252110e65c257b7adedd2d5fc235e1",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 0,
+      "request_exceptions": [],
+      "prefix_recovery": {
+        "verified": true,
+        "model_calls": 0,
+        "new_gameplay_trials": 0,
+        "original_game_record_sha256": "beaaa7073bfd57148d560ca7c28de8fff7107982cb8101c2ece85c5d4f50d71c",
+        "original_api_usage_sha256": "20b9c79a21a197a7d7d030fc257ea93db45e6c473c498de7b86cf3247d0d6e40",
+        "output_before_last_response": 9486,
+        "actual_output_tokens": 14095,
+        "output_exceeding_budget_discarded": 2095,
+        "action_token_cumulative_max": 9303,
+        "all_executed_actions_before_terminal_response": true,
+        "all_executed_actions_within_time_budget": true,
+        "initial_frame_equal": true,
+        "cpu_replay_score": 2.7777777777777777,
+        "cpu_replay_actions_per_level": [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interpretation": "Score of the verified executed prefix at 12000 generated tokens. Terminal incomplete/over-budget response made no real game actions. Actual API cost remains unchanged."
+      },
+      "effective_output_budget": 12000,
+      "source_job": "<LOCAL_PATH>/claude"
+    },
+    {
+      "game_id": "vc33-5430563c",
+      "number_of_levels": 7,
+      "levels_completed": 1,
+      "state": "gave_up",
+      "score": 0.484764542936288,
+      "reported_score": 0.484764542936288,
+      "score_mismatch": false,
+      "actions": 23,
+      "actions_per_level": [
+        19,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        7,
+        18,
+        44,
+        61,
+        131,
+        34,
+        152
+      ],
+      "tokens": 10245,
+      "wallclock_seconds": 180.96900000001187,
+      "solver_note": "tokens=13822",
+      "api_usage": {
+        "prompt_tokens": 233056,
+        "completion_tokens": 13822,
+        "total_tokens": 246878,
+        "cached_tokens": 196608
+      },
+      "api_requests": 13,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.672
+        },
+        {
+          "status": 200,
+          "header_seconds": 0.86
+        },
+        {
+          "status": 200,
+          "header_seconds": 0.985
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.156
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.203
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.219
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.5
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.891
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.625
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.61
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.047
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.781
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "8bd0509b25a4f7f0e45e54cf8d6003a97caaf851c4f66db30b625b2a4a2b627f",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 0,
+      "request_exceptions": [],
+      "prefix_recovery": {
+        "verified": true,
+        "model_calls": 0,
+        "new_gameplay_trials": 0,
+        "original_game_record_sha256": "beaaa7073bfd57148d560ca7c28de8fff7107982cb8101c2ece85c5d4f50d71c",
+        "original_api_usage_sha256": "2e323379fd34cbf77d81b2029efb0be6007ed726600eb9e7a923e2b46839c136",
+        "output_before_last_response": 10245,
+        "actual_output_tokens": 13822,
+        "output_exceeding_budget_discarded": 1822,
+        "action_token_cumulative_max": 10245,
+        "all_executed_actions_before_terminal_response": true,
+        "all_executed_actions_within_time_budget": true,
+        "initial_frame_equal": true,
+        "cpu_replay_score": 0.484764542936288,
+        "cpu_replay_actions_per_level": [
+          19,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interpretation": "Score of the verified executed prefix at 12000 generated tokens. Terminal incomplete/over-budget response made no real game actions. Actual API cost remains unchanged."
+      },
+      "effective_output_budget": 12000,
+      "source_job": "<LOCAL_PATH>/claude"
+    },
+    {
+      "game_id": "ft09-0d8bbf25",
+      "number_of_levels": 6,
+      "levels_completed": 1,
+      "state": "gave_up",
+      "score": 4.761904761904762,
+      "reported_score": 4.761904761904762,
+      "score_mismatch": false,
+      "actions": 4,
+      "actions_per_level": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        43,
+        12,
+        23,
+        28,
+        65,
+        37
+      ],
+      "tokens": 9913,
+      "wallclock_seconds": 145.625,
+      "solver_note": "tokens=12100",
+      "api_usage": {
+        "prompt_tokens": 187620,
+        "completion_tokens": 12100,
+        "total_tokens": 199720,
+        "cached_tokens": 164608
+      },
+      "api_requests": 11,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.25
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.516
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.687
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.843
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.204
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.594
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.422
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.219
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 5.828
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "4cbcde312086a880f1c56728c4a38d20b8ec3609705f95c394d71523997e829f",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 0,
+      "element_layer": {
+        "elements": 4,
+        "hypotheses": 2,
+        "tests": 2,
+        "events": 4,
+        "registry_calls": [
+          {
+            "query": null,
+            "exception_type": "ValueError"
+          },
+          {
+            "query": null,
+            "exception_type": "ValueError"
+          },
+          {
+            "query": null,
+            "exception_type": "ValueError"
+          },
+          {
+            "query": null,
+            "accepted": true
+          }
+        ],
+        "checkpoint_error": null
+      },
+      "request_exceptions": [],
+      "prefix_recovery": {
+        "verified": true,
+        "model_calls": 0,
+        "new_gameplay_trials": 0,
+        "original_game_record_sha256": "3c18de98ccd566b2d3ff7a951fa7acfbd8484486cec4d4cd46641189acbcf751",
+        "original_api_usage_sha256": "fe1a30e0e1fb494cc8026b7246b44e7a7b561c2ec823fadef542dbdbe5ac544e",
+        "output_before_last_response": 10137,
+        "actual_output_tokens": 12100,
+        "output_exceeding_budget_discarded": 100,
+        "action_token_cumulative_max": 9913,
+        "all_executed_actions_before_terminal_response": true,
+        "all_executed_actions_within_time_budget": true,
+        "initial_frame_equal": true,
+        "cpu_replay_score": 4.761904761904762,
+        "cpu_replay_actions_per_level": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interpretation": "Score of the verified executed prefix at 12000 generated tokens. Terminal incomplete/over-budget response made no real game actions. Actual API cost remains unchanged."
+      },
+      "effective_output_budget": 12000,
+      "source_job": "<LOCAL_PATH>/current"
+    },
+    {
+      "game_id": "lp85-305b61c3",
+      "number_of_levels": 8,
+      "levels_completed": 1,
+      "state": "gave_up",
+      "score": 2.7777777777777777,
+      "reported_score": 2.7777777777777777,
+      "score_mismatch": false,
+      "actions": 6,
+      "actions_per_level": [
+        5,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        17,
+        38,
+        31,
+        16,
+        41,
+        60,
+        26,
+        159
+      ],
+      "tokens": 11784,
+      "wallclock_seconds": 167.18799999999464,
+      "solver_note": "tokens=12074",
+      "api_usage": {
+        "prompt_tokens": 158530,
+        "completion_tokens": 12074,
+        "total_tokens": 170604,
+        "cached_tokens": 132864
+      },
+      "api_requests": 10,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.125
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.75
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.531
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.422
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.609
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.344
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.891
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.969
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "4997fa890beb0f982d16d97aec2a39c8cf252110e65c257b7adedd2d5fc235e1",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 0,
+      "element_layer": {
+        "elements": 0,
+        "hypotheses": 0,
+        "tests": 0,
+        "events": 6,
+        "registry_calls": [],
+        "checkpoint_error": null
+      },
+      "request_exceptions": [],
+      "prefix_recovery": {
+        "verified": true,
+        "model_calls": 0,
+        "new_gameplay_trials": 0,
+        "original_game_record_sha256": "3c18de98ccd566b2d3ff7a951fa7acfbd8484486cec4d4cd46641189acbcf751",
+        "original_api_usage_sha256": "a06b3209a03127090f368d4c03bb16910e815a4e67865e0251f4c240d93a8d6d",
+        "output_before_last_response": 11784,
+        "actual_output_tokens": 12074,
+        "output_exceeding_budget_discarded": 74,
+        "action_token_cumulative_max": 11784,
+        "all_executed_actions_before_terminal_response": true,
+        "all_executed_actions_within_time_budget": true,
+        "initial_frame_equal": true,
+        "cpu_replay_score": 2.7777777777777777,
+        "cpu_replay_actions_per_level": [
+          5,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interpretation": "Score of the verified executed prefix at 12000 generated tokens. Terminal incomplete/over-budget response made no real game actions. Actual API cost remains unchanged."
+      },
+      "effective_output_budget": 12000,
+      "source_job": "<LOCAL_PATH>/current"
+    },
+    {
+      "game_id": "vc33-5430563c",
+      "number_of_levels": 7,
+      "levels_completed": 1,
+      "state": "gave_up",
+      "score": 2.734375,
+      "reported_score": 2.734375,
+      "score_mismatch": false,
+      "actions": 11,
+      "actions_per_level": [
+        8,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        7,
+        18,
+        44,
+        61,
+        131,
+        34,
+        152
+      ],
+      "tokens": 11492,
+      "wallclock_seconds": 191.82800000000861,
+      "solver_note": "tokens=15187",
+      "api_usage": {
+        "prompt_tokens": 277079,
+        "completion_tokens": 15187,
+        "total_tokens": 292266,
+        "cached_tokens": 248064
+      },
+      "api_requests": 15,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.781
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.438
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.656
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.187
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.937
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.844
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.188
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.625
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.625
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.687
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.438
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.438
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.031
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.172
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "8bd0509b25a4f7f0e45e54cf8d6003a97caaf851c4f66db30b625b2a4a2b627f",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 0,
+      "element_layer": {
+        "elements": 0,
+        "hypotheses": 0,
+        "tests": 0,
+        "events": 11,
+        "registry_calls": [],
+        "checkpoint_error": null
+      },
+      "request_exceptions": [],
+      "prefix_recovery": {
+        "verified": true,
+        "model_calls": 0,
+        "new_gameplay_trials": 0,
+        "original_game_record_sha256": "3c18de98ccd566b2d3ff7a951fa7acfbd8484486cec4d4cd46641189acbcf751",
+        "original_api_usage_sha256": "579baa8b680c575f24bd859d4f61148d9b8bb0edaf5021381db2b3443a9fafdb",
+        "output_before_last_response": 11492,
+        "actual_output_tokens": 15187,
+        "output_exceeding_budget_discarded": 3187,
+        "action_token_cumulative_max": 11492,
+        "all_executed_actions_before_terminal_response": true,
+        "all_executed_actions_within_time_budget": true,
+        "initial_frame_equal": true,
+        "cpu_replay_score": 2.734375,
+        "cpu_replay_actions_per_level": [
+          8,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interpretation": "Score of the verified executed prefix at 12000 generated tokens. Terminal incomplete/over-budget response made no real game actions. Actual API cost remains unchanged."
+      },
+      "effective_output_budget": 12000,
+      "source_job": "<LOCAL_PATH>/current"
+    },
+    {
+      "game_id": "m0r0-492f87ba",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 3,
+      "actions_per_level": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        30,
+        111,
+        203,
+        26,
+        500,
+        237
+      ],
+      "tokens": 2157,
+      "wallclock_seconds": 137.5,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 117791,
+        "completion_tokens": 12000,
+        "total_tokens": 129791,
+        "cached_tokens": 92928
+      },
+      "api_requests": 9,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 4.734
+        },
+        {
+          "status": 200,
+          "header_seconds": 0.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.39
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.078
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.547
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.922
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.5
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.375
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.734
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "c3e67dcc1e70b93f69dd78b71a8a7a544814c03b7daa48086aef16b3feebdacc",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 0,
+      "request_exceptions": []
+    },
+    {
+      "game_id": "sc25-635fd71a",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 13,
+      "actions_per_level": [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        36,
+        6,
+        32,
+        83,
+        143,
+        50
+      ],
+      "tokens": 9237,
+      "wallclock_seconds": 138.5,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 205774,
+        "completion_tokens": 12000,
+        "total_tokens": 217774,
+        "cached_tokens": 175104
+      },
+      "api_requests": 13,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.484
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.625
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.219
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.11
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.266
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.735
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.766
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.141
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.703
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.437
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.75
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.578
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.875
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "f18ffc82c325f9b7181ec993726139ff885eec6e0cc9a12d24f5c7ba63e46df5",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 0,
+      "request_exceptions": []
+    },
+    {
+      "game_id": "r11l-495a7899",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 4,
+      "actions_per_level": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        22,
+        33,
+        51,
+        26,
+        52,
+        49
+      ],
+      "tokens": 6354,
+      "wallclock_seconds": 131.68700000000536,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 136776,
+        "completion_tokens": 12000,
+        "total_tokens": 148776,
+        "cached_tokens": 110848
+      },
+      "api_requests": 8,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 5.015
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.25
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.547
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.532
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.891
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.313
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.937
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.078
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "344640eecc6789393e6bb37a0156ee33b1377e36931b75186a5c032854084f70",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 0,
+      "request_exceptions": []
+    },
+    {
+      "game_id": "m0r0-492f87ba",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 6,
+      "actions_per_level": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        30,
+        111,
+        203,
+        26,
+        500,
+        237
+      ],
+      "tokens": 10711,
+      "wallclock_seconds": 135.71900000001187,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 200220,
+        "completion_tokens": 12000,
+        "total_tokens": 212220,
+        "cached_tokens": 176640
+      },
+      "api_requests": 13,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.719
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.063
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.594
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.859
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.406
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.359
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.843
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.532
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.094
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.656
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.766
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.313
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.282
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "c3e67dcc1e70b93f69dd78b71a8a7a544814c03b7daa48086aef16b3feebdacc",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 0,
+      "element_layer": {
+        "elements": 0,
+        "hypotheses": 0,
+        "tests": 0,
+        "events": 6,
+        "registry_calls": [],
+        "checkpoint_error": null
+      },
+      "request_exceptions": []
+    },
+    {
+      "game_id": "sc25-635fd71a",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 12,
+      "actions_per_level": [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        36,
+        6,
+        32,
+        83,
+        143,
+        50
+      ],
+      "tokens": 9785,
+      "wallclock_seconds": 145.56200000000536,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 243959,
+        "completion_tokens": 12000,
+        "total_tokens": 255959,
+        "cached_tokens": 215296
+      },
+      "api_requests": 15,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.281
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.5
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.25
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.14
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.282
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.641
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.187
+        },
+        {
+          "status": 200,
+          "header_seconds": 5.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.563
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.047
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.375
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.984
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.281
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.297
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "f18ffc82c325f9b7181ec993726139ff885eec6e0cc9a12d24f5c7ba63e46df5",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 0,
+      "element_layer": {
+        "elements": 0,
+        "hypotheses": 0,
+        "tests": 0,
+        "events": 12,
+        "registry_calls": [],
+        "checkpoint_error": null
+      },
+      "request_exceptions": []
+    },
+    {
+      "game_id": "r11l-495a7899",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 4,
+      "actions_per_level": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        22,
+        33,
+        51,
+        26,
+        52,
+        49
+      ],
+      "tokens": 6890,
+      "wallclock_seconds": 119.64000000001397,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 129152,
+        "completion_tokens": 12000,
+        "total_tokens": 141152,
+        "cached_tokens": 103168
+      },
+      "api_requests": 9,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.375
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.375
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.047
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.766
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.39
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.547
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.437
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.734
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.937
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "344640eecc6789393e6bb37a0156ee33b1377e36931b75186a5c032854084f70",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 0,
+      "element_layer": {
+        "elements": 0,
+        "hypotheses": 0,
+        "tests": 0,
+        "events": 4,
+        "registry_calls": [],
+        "checkpoint_error": null
+      },
+      "request_exceptions": []
+    },
+    {
+      "game_id": "r11l-495a7899",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 3,
+      "actions_per_level": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        22,
+        33,
+        51,
+        26,
+        52,
+        49
+      ],
+      "tokens": 5854,
+      "wallclock_seconds": 120.57800000000861,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 137398,
+        "completion_tokens": 12000,
+        "total_tokens": 149398,
+        "cached_tokens": 114688
+      },
+      "api_requests": 10,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.0
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.25
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.297
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.0
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.109
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.469
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.063
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.547
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.937
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.688
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "344640eecc6789393e6bb37a0156ee33b1377e36931b75186a5c032854084f70",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 1,
+      "request_exceptions": []
+    },
+    {
+      "game_id": "sc25-635fd71a",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 18,
+      "actions_per_level": [
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        36,
+        6,
+        32,
+        83,
+        143,
+        50
+      ],
+      "tokens": 10781,
+      "wallclock_seconds": 133.67199999999139,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 210363,
+        "completion_tokens": 12000,
+        "total_tokens": 222363,
+        "cached_tokens": 185600
+      },
+      "api_requests": 13,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.688
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.344
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.234
+        },
+        {
+          "status": 200,
+          "header_seconds": 0.938
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.328
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.703
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.594
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.109
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.188
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.938
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.234
+        },
+        {
+          "status": 200,
+          "header_seconds": 6.562
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "f18ffc82c325f9b7181ec993726139ff885eec6e0cc9a12d24f5c7ba63e46df5",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 1,
+      "request_exceptions": []
+    },
+    {
+      "game_id": "m0r0-492f87ba",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 11,
+      "actions_per_level": [
+        11,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        30,
+        111,
+        203,
+        26,
+        500,
+        237
+      ],
+      "tokens": 3013,
+      "wallclock_seconds": 128.79699999999139,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 151733,
+        "completion_tokens": 12000,
+        "total_tokens": 163733,
+        "cached_tokens": 128768
+      },
+      "api_requests": 11,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.156
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.266
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.578
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.406
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.359
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.359
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.266
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.391
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.062
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "c3e67dcc1e70b93f69dd78b71a8a7a544814c03b7daa48086aef16b3feebdacc",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 1,
+      "request_exceptions": []
+    },
+    {
+      "game_id": "r11l-495a7899",
+      "number_of_levels": 6,
+      "levels_completed": 1,
+      "state": "gave_up",
+      "score": 4.761904761904762,
+      "reported_score": 4.761904761904762,
+      "score_mismatch": false,
+      "actions": 7,
+      "actions_per_level": [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        22,
+        33,
+        51,
+        26,
+        52,
+        49
+      ],
+      "tokens": 10986,
+      "wallclock_seconds": 130.28100000001723,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 194652,
+        "completion_tokens": 12000,
+        "total_tokens": 206652,
+        "cached_tokens": 172800
+      },
+      "api_requests": 13,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.125
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.203
+        },
+        {
+          "status": 200,
+          "header_seconds": 0.906
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.937
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.703
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.563
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.531
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.782
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.078
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.109
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.36
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.328
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.281
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "344640eecc6789393e6bb37a0156ee33b1377e36931b75186a5c032854084f70",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 1,
+      "element_layer": {
+        "elements": 0,
+        "hypotheses": 0,
+        "tests": 0,
+        "events": 7,
+        "registry_calls": [
+          {
+            "query": null,
+            "exception_type": "ValueError"
+          }
+        ],
+        "checkpoint_error": null
+      },
+      "request_exceptions": []
+    },
+    {
+      "game_id": "sc25-635fd71a",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 20,
+      "actions_per_level": [
+        20,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        36,
+        6,
+        32,
+        83,
+        143,
+        50
+      ],
+      "tokens": 11954,
+      "wallclock_seconds": 145.5,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 294416,
+        "completion_tokens": 12000,
+        "total_tokens": 306416,
+        "cached_tokens": 261632
+      },
+      "api_requests": 14,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.828
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.469
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.407
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.032
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.125
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.89
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.328
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.421
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.297
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.391
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.062
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.437
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.531
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "f18ffc82c325f9b7181ec993726139ff885eec6e0cc9a12d24f5c7ba63e46df5",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 1,
+      "element_layer": {
+        "elements": 0,
+        "hypotheses": 0,
+        "tests": 0,
+        "events": 20,
+        "registry_calls": [],
+        "checkpoint_error": null
+      },
+      "request_exceptions": []
+    },
+    {
+      "game_id": "m0r0-492f87ba",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 10,
+      "actions_per_level": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        30,
+        111,
+        203,
+        26,
+        500,
+        237
+      ],
+      "tokens": 11260,
+      "wallclock_seconds": 128.64100000000326,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 134532,
+        "completion_tokens": 12000,
+        "total_tokens": 146532,
+        "cached_tokens": 113920
+      },
+      "api_requests": 10,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.141
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.078
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.328
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.547
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.25
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.25
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.484
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.312
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.937
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.625
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "c3e67dcc1e70b93f69dd78b71a8a7a544814c03b7daa48086aef16b3feebdacc",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 1,
+      "element_layer": {
+        "elements": 0,
+        "hypotheses": 0,
+        "tests": 0,
+        "events": 10,
+        "registry_calls": [],
+        "checkpoint_error": null
+      },
+      "request_exceptions": []
+    },
+    {
+      "game_id": "vc33-5430563c",
+      "number_of_levels": 7,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 7,
+      "actions_per_level": [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        7,
+        18,
+        44,
+        61,
+        131,
+        34,
+        152
+      ],
+      "tokens": 7610,
+      "wallclock_seconds": 130.90599999998813,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 151881,
+        "completion_tokens": 12000,
+        "total_tokens": 163881,
+        "cached_tokens": 129280
+      },
+      "api_requests": 11,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.36
+        },
+        {
+          "status": 200,
+          "header_seconds": 0.937
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.125
+        },
+        {
+          "status": 200,
+          "header_seconds": 0.938
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.156
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.703
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.765
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.484
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.062
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.937
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "8bd0509b25a4f7f0e45e54cf8d6003a97caaf851c4f66db30b625b2a4a2b627f",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 1,
+      "request_exceptions": []
+    },
+    {
+      "game_id": "lp85-305b61c3",
+      "number_of_levels": 8,
+      "levels_completed": 1,
+      "state": "gave_up",
+      "score": 2.7777777777777777,
+      "reported_score": 2.7777777777777777,
+      "score_mismatch": false,
+      "actions": 13,
+      "actions_per_level": [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        17,
+        38,
+        31,
+        16,
+        41,
+        60,
+        26,
+        159
+      ],
+      "tokens": 8399,
+      "wallclock_seconds": 121.45300000000861,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 141232,
+        "completion_tokens": 12000,
+        "total_tokens": 153232,
+        "cached_tokens": 118528
+      },
+      "api_requests": 9,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.36
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.687
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.078
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.531
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.907
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.891
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.829
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.532
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.579
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "4997fa890beb0f982d16d97aec2a39c8cf252110e65c257b7adedd2d5fc235e1",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 1,
+      "request_exceptions": []
+    },
+    {
+      "game_id": "ft09-0d8bbf25",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 7,
+      "actions_per_level": [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        43,
+        12,
+        23,
+        28,
+        65,
+        37
+      ],
+      "tokens": 11387,
+      "wallclock_seconds": 131.40599999998813,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 209368,
+        "completion_tokens": 12000,
+        "total_tokens": 221368,
+        "cached_tokens": 185088
+      },
+      "api_requests": 12,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.204
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 3.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 4.031
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.234
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.844
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.61
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.531
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.953
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.485
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.562
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.719
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "4cbcde312086a880f1c56728c4a38d20b8ec3609705f95c394d71523997e829f",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "claude",
+      "repeat": 1,
+      "request_exceptions": []
+    },
+    {
+      "game_id": "vc33-5430563c",
+      "number_of_levels": 7,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 5,
+      "actions_per_level": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        7,
+        18,
+        44,
+        61,
+        131,
+        34,
+        152
+      ],
+      "tokens": 5158,
+      "wallclock_seconds": 121.625,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 135781,
+        "completion_tokens": 12000,
+        "total_tokens": 147781,
+        "cached_tokens": 111616
+      },
+      "api_requests": 10,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.39
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.297
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.156
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.485
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.109
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.672
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.672
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.281
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "8bd0509b25a4f7f0e45e54cf8d6003a97caaf851c4f66db30b625b2a4a2b627f",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 1,
+      "element_layer": {
+        "elements": 4,
+        "hypotheses": 2,
+        "tests": 1,
+        "events": 5,
+        "registry_calls": [
+          {
+            "query": null,
+            "exception_type": "ValueError"
+          },
+          {
+            "query": null,
+            "accepted": true
+          }
+        ],
+        "checkpoint_error": null
+      },
+      "request_exceptions": []
+    },
+    {
+      "game_id": "lp85-305b61c3",
+      "number_of_levels": 8,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 4,
+      "actions_per_level": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        17,
+        38,
+        31,
+        16,
+        41,
+        60,
+        26,
+        159
+      ],
+      "tokens": 8794,
+      "wallclock_seconds": 123.125,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 160333,
+        "completion_tokens": 12000,
+        "total_tokens": 172333,
+        "cached_tokens": 137728
+      },
+      "api_requests": 11,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.312
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.859
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.438
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.062
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.532
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.172
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.36
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.375
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.344
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.484
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "4997fa890beb0f982d16d97aec2a39c8cf252110e65c257b7adedd2d5fc235e1",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 1,
+      "element_layer": {
+        "elements": 4,
+        "hypotheses": 2,
+        "tests": 1,
+        "events": 4,
+        "registry_calls": [
+          {
+            "query": null,
+            "exception_type": "ValueError"
+          },
+          {
+            "query": null,
+            "exception_type": "ValueError"
+          },
+          {
+            "query": null,
+            "exception_type": "ValueError"
+          },
+          {
+            "query": null,
+            "accepted": true
+          }
+        ],
+        "checkpoint_error": null
+      },
+      "request_exceptions": []
+    },
+    {
+      "game_id": "ft09-0d8bbf25",
+      "number_of_levels": 6,
+      "levels_completed": 0,
+      "state": "gave_up",
+      "score": 0.0,
+      "reported_score": 0.0,
+      "score_mismatch": false,
+      "actions": 5,
+      "actions_per_level": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselines": [
+        43,
+        12,
+        23,
+        28,
+        65,
+        37
+      ],
+      "tokens": 10049,
+      "wallclock_seconds": 129.06299999999464,
+      "solver_note": "tokens=12000",
+      "api_usage": {
+        "prompt_tokens": 187126,
+        "completion_tokens": 12000,
+        "total_tokens": 199126,
+        "cached_tokens": 165376
+      },
+      "api_requests": 11,
+      "api_http": [
+        {
+          "status": 200,
+          "header_seconds": 1.656
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.281
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.063
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.641
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.422
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.453
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.282
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.406
+        },
+        {
+          "status": 200,
+          "header_seconds": 2.235
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.531
+        },
+        {
+          "status": 200,
+          "header_seconds": 1.375
+        }
+      ],
+      "returned_models": [
+        "qwen3.8-flash"
+      ],
+      "context_started_empty": true,
+      "initial_frame_hash": "4cbcde312086a880f1c56728c4a38d20b8ec3609705f95c394d71523997e829f",
+      "budget_stop": {
+        "output_tokens": true,
+        "input_tokens": false,
+        "request_count": false
+      },
+      "source_arm": "current",
+      "repeat": 1,
+      "element_layer": {
+        "elements": 5,
+        "hypotheses": 4,
+        "tests": 2,
+        "events": 5,
+        "registry_calls": [
+          {
+            "query": null,
+            "exception_type": "ValueError"
+          },
+          {
+            "query": null,
+            "accepted": true
+          },
+          {
+            "query": null,
+            "exception_type": "ValueError"
+          },
+          {
+            "query": null,
+            "accepted": true
+          }
+        ],
+        "checkpoint_error": null
+      },
+      "request_exceptions": []
+    }
+  ],
+  "cpu_verified_prefix_recoveries": 6,
+  "usage": {
+    "prompt_tokens": 4366753,
+    "completion_tokens": 295488,
+    "total_tokens": 4662241,
+    "cached_tokens": 3760896
+  },
+  "limits": "Exposed public development games, two repeats only, hosted API version; no independent generalization, hidden-score or medal claim."
+}

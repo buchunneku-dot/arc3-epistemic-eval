@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "source": "Sanitized Kaggle CLI submission table (arc-prize-2026-arc-agi-3) and local benchmark.json summaries (usernames/URLs omitted).",
+  "official_submissions_count": 10,
+  "official_submissions": [
+    {
+      "ref": 57587617,
+      "date_utc": "2026-10-24",
+      "label": "claude-v1",
+      "description": "Franzen M2 + R1 grace + R2 keepalive + R3 watchdog + S1 score-aware prompt",
+      "public_score": 28.1,
+      "private_score": 30.23,
+      "status": "COMPLETE"
+    },
+    {
+      "ref": 57640912,
+      "date_utc": "2026-10-25",
+      "label": "v5.1",
+      "description": "",
+      "public_score": 28.99,
+      "private_score": 29.08,
+      "status": "COMPLETE"
+    },
+    {
+      "ref": 57676139,
+      "date_utc": "2026-10-26",
+      "label": "v5.7",
+      "description": "frozen v5.1 + 10 full gameplay skill cards directly in system prompt",
+      "public_score": 26.55,
+      "private_score": 30.04,
+      "status": "COMPLETE"
+    },
+    {
+      "ref": 57708812,
+      "date_utc": "2026-10-27",
+      "label": "unlabeled_1027",
+      "description": "",
+      "public_score": 27.91,
+      "private_score": 29.23,
+      "status": "COMPLETE"
+    },
+    {
+      "ref": 57742386,
+      "date_utc": "2026-10-28",
+      "label": "claude-v4a",
+      "description": "Franzen M2 + SLM + HF + R1-R3/G1/P1 + D' priority + no-op repeat guard",
+      "public_score": 29.14,
+      "private_score": 28.0,
+      "status": "COMPLETE"
+    },
+    {
+      "ref": 57779615,
+      "date_utc": "2026-10-29",
+      "label": "claude-v5a",
+      "description": "v4a + stack-s9 H3v2.1 inference audit",
+      "public_score": 24.53,
+      "private_score": 30.05,
+      "status": "COMPLETE"
+    },
+    {
+      "ref": 57809930,
+      "date_utc": "2026-10-30",
+      "label": "v6",
+      "description": "v4a + pace-aware slot priority (k0=3 alpha=1 Bx2)",
+      "public_score": 24.13,
+      "private_score": 26.83,
+      "status": "COMPLETE"
+    },
+    {
+      "ref": 57846966,
+      "date_utc": "2026-10-31",
+      "label": "v7",
+      "description": "v4a + probe-then-D' (unstarted games first, hand over at first clear or 20k tokens)",
+      "public_score": 24.43,
+      "private_score": 31.31,
+      "status": "COMPLETE"
+    },
+    {
+      "ref": 57871391,
+      "date_utc": "2026-11-01",
+      "label": "v8",
+      "description": "Franzen M2 unchanged + solved-level memory + platform protections only (no HF, D', no-op guard)",
+      "public_score": 30.6,
+      "private_score": 34.76,
+      "status": "COMPLETE"
+    },
+    {
+      "ref": 57893581,
+      "date_utc": "2026-11-02",
+      "label": "unlabeled_1102",
+      "description": "",
+      "public_score": 26.93,
+      "private_score": 30.46,
+      "status": "COMPLETE"
+    }
+  ],
+  "arc3_kaggle_kernels_count": 34,
+  "total_gpu_benchmark_runs": 318,
+  "gpu_benchmarks": [
+    {
+      "run": "bench/benchmark.json",
+      "n_runs": 80,
+      "mean_score": 26.1407,
+      "nonzero": 80,
+      "levels_completed": 240,
+      "total_levels": 576
+    },
+    {
+      "run": "bench2/benchmark.json",
+      "n_runs": 40,
+      "mean_score": 23.2262,
+      "nonzero": 39,
+      "levels_completed": 113,
+      "total_levels": 288
+    },
+    {
+      "run": "exp_a/benchmark.json",
+      "n_runs": 10,
+      "mean_score": 21.782,
+      "nonzero": 10,
+      "levels_completed": 26,
+      "total_levels": 70
+    },
+    {
+      "run": "exp_a_full/benchmark.json",
+      "n_runs": 10,
+      "mean_score": 21.782,
+      "nonzero": 10,
+      "levels_completed": 26,
+      "total_levels": 70
+    },
+    {
+      "run": "sched_k1/arm_v4a/benchmark.json",
+      "n_runs": 25,
+      "mean_score": 49.1565,
+      "nonzero": 21,
+      "levels_completed": 101,
+      "total_levels": 183
+    },
+    {
+      "run": "sched_k1/arm_v6/benchmark.json",
+      "n_runs": 25,
+      "mean_score": 33.6639,
+      "nonzero": 14,
+      "levels_completed": 64,
+      "total_levels": 183
+    },
+    {
+      "run": "sched_k4/arm_v7/benchmark.json",
+      "n_runs": 25,
+      "mean_score": 39.6577,
+      "nonzero": 20,
+      "levels_completed": 90,
+      "total_levels": 183
+    },
+    {
+      "run": "sched_k5/arm_v7r/benchmark.json",
+      "n_runs": 25,
+      "mean_score": 40.0361,
+      "nonzero": 20,
+      "levels_completed": 88,
+      "total_levels": 183
+    },
+    {
+      "run": "sched_k6/arm_v8/benchmark.json",
+      "n_runs": 25,
+      "mean_score": 26.7796,
+      "nonzero": 23,
+      "levels_completed": 71,
+      "total_levels": 183
+    },
+    {
+      "run": "sched_k7/arm_v8/benchmark.json",
+      "n_runs": 25,
+      "mean_score": 26.842,
+      "nonzero": 23,
+      "levels_completed": 73,
+      "total_levels": 183
+    },
+    {
+      "run": "v1_smoke/benchmark.json",
+      "n_runs": 3,
+      "mean_score": 91.6667,
+      "nonzero": 3,
+      "levels_completed": 20,
+      "total_levels": 21
+    },
+    {
+      "run": "v3_smoke/benchmark.json",
+      "n_runs": 25,
+      "mean_score": 18.7837,
+      "nonzero": 22,
+      "levels_completed": 57,
+      "total_levels": 183
+    }
+  ]
+}
