@@ -7,7 +7,7 @@ Evaluation suite measuring **how frontier teacher model capability affects a fix
 - **Splits & contamination:** 25 public ARC-AGI-3 demos are calibration/regression-only; unseen eval uses 20 original procedural games (`games_suite/`, `g11`–`g20` held out) and 4 fault-injected micro-tasks (`benchmark/`, sealed `eval` seeds `1000–1049`).
 - **Controls:** Matched action/turn/time/token budgets; fresh Python subprocess per tool call (only `WORK_DIR`/SQLite persists); exact reference solvers; 4-stage funnel (`Delivered → Adopted → Grounded → Solved & Cost`).
 - **Statistics:** Official level-weighted RHAE score, equal-weight mean across games (zeros kept, no best-of-`k`), paired game-cluster bootstrap 95% CIs (`10,000` resamples, seed `20261024`).
-- **Leaderboard splits:** Kaggle ARC-AGI-3 uses 25 public demos, 55 semi-private games (*Public LB*), and 55 fully private games (*Private LB*, final unseen score).
+- **Evaluation splits:** ARC-AGI-3 uses 25 public demos, 55 semi-private games (*Public split*), and 55 fully private games (*Private split*, final unseen score).
 
 ## Components
 
@@ -20,9 +20,9 @@ Evaluation suite measuring **how frontier teacher model capability affects a fix
 
 ## Verified Results
 
-**Official Kaggle Submissions (10 `COMPLETE`, 34 GPU Kernels, 318 GPU Runs)**
+**Blind-Evaluated ARC-AGI-3 Submissions (10 `COMPLETE`, 34 GPU Kernels, 318 GPU Runs)**
 
-| Strategy | Public LB | **Private LB** |
+| Strategy | Public (55 semi-private) | **Private (55 fully private)** |
 |---|---:|---:|
 | Baseline runtime + fault protections + score-aware prompt | `28.10` | `30.23` |
 | Expanded prompt with 10 full skill cards (`+92.5%` text) | `26.55` | `30.04` |
