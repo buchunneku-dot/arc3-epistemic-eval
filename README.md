@@ -1,6 +1,6 @@
 # Epistemic-Transfer Bench
 
-Evaluation suite for **inference-time agent scaffolding, persistent memory, and tool-contract grounding** on unfamiliar `64×64`, 16-color grid environments (zero weight training or fine-tuning).
+Evaluation suite measuring **how frontier teacher model capability affects a fixed smaller student model** via inference-time verification contracts (`<= 2,000` chars) on unfamiliar `64×64`, 16-color grid environments (zero weight training or fine-tuning).
 
 ## Methodology
 
