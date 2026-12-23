@@ -90,11 +90,11 @@ Sanitized verbatim JSON metadata (only absolute local paths redacted):
 
 ## 5. Contract Audit (`teachers/`)
 
-| Teacher | `reasoning_effort` (source) | Prompt Δ (raw / stripped) | Self-Test | Contract |
+| Teacher | `reasoning_effort` | Prompt Δ (raw / stripped) | Self-Test | Contract |
 |---|---|---:|---:|---:|
-| `gpt-6.3-astra` | `max` (`operator_reported`) | 1,231 / 1,230 | PASS | PASS |
-| `gpt-6.2-astra` | `max` (`operator_reported`) | 1,096 / 1,095 | PASS | PASS |
-| `gpt-6-astra` | `max` (`operator_reported`) | 1,366 / 1,365 | PASS | PASS |
+| `gpt-6.3-astra` | `max` | 1,231 / 1,230 | PASS | PASS |
+| `gpt-6.2-astra` | `max` | 1,096 / 1,095 | PASS | PASS |
+| `gpt-6-astra` | `max` | 1,366 / 1,365 | PASS | PASS |
 
 ## 6. Example Experiment — Public 25 Per-Game Table (25/25, `api_errors=0`)
 

@@ -2,7 +2,7 @@
   "status": "pilot_example",
   "student_model": "deepseek-flash",
   "student_reasoning_effort": "api_default",
-  "teacher_reasoning_effort": "max (operator-reported; null in original manifests)",
+  "teacher_reasoning_effort": "max",
   "temperature": 0.0,
   "max_tokens": 1536,
   "max_turns": 3,

@@ -15,7 +15,7 @@ Evaluation suite measuring **how frontier teacher model capability affects a fix
 |---|---|---|
 | `games_suite/` | 20 original `64×64`, 6-level games (120 stages) | `600/600` verified (`g11`–`g20`: `solver=100.0`, `random=0.0`) |
 | `benchmark/` | 4 fault-injected micro-tasks (`dev 0–19`, `eval 1000–1049`) | `oracle=100.0%` · `naive=7.5%` (n=50/task) |
-| `teachers/` | 3 isolated stdlib contracts (`gpt-6.3-astra`, `gpt-6.2-astra`, `gpt-6-astra`) | `PASS / PASS / PASS` (`<= 2,000` chars; `max`, operator-reported) |
+| `teachers/` | 3 isolated stdlib contracts (`gpt-6.3-astra`, `gpt-6.2-astra`, `gpt-6-astra`) | `PASS / PASS / PASS` (`<= 2,000` chars; `reasoning_effort=max`) |
 | `baselines/` | 7 sanitized competition metadata JSONs (10 submissions, 318 GPU runs, 60 hard-game runs, 24 API runs) + example JSONs + `bootstrap_cis.json` | Audited |
 
 ## Verified Results

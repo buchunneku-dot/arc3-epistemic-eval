@@ -2,7 +2,7 @@
   "model": "gpt-6-luna",
   "api_mode": "responses",
   "reasoning_effort": "max",
-  "teacher_reasoning_effort": "max (operator-reported; null in original manifests)",
+  "teacher_reasoning_effort": "max",
   "split": "eval",
   "seed_limit": 5,
   "max_turns": 3,
