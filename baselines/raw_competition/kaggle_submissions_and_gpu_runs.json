@@ -94,8 +94,7 @@
       "status": "COMPLETE"
     }
   ],
-  "arc3_kaggle_kernels_count": 34,
-  "total_gpu_benchmark_runs": 318,
+  "total_gpu_benchmark_runs": 308,
   "gpu_benchmarks": [
     {
       "run": "bench/benchmark.json",
@@ -115,14 +114,6 @@
     },
     {
       "run": "exp_a/benchmark.json",
-      "n_runs": 10,
-      "mean_score": 21.782,
-      "nonzero": 10,
-      "levels_completed": 26,
-      "total_levels": 70
-    },
-    {
-      "run": "exp_a_full/benchmark.json",
       "n_runs": 10,
       "mean_score": 21.782,
       "nonzero": 10,
@@ -193,5 +184,6 @@
       "levels_completed": 57,
       "total_levels": 183
     }
-  ]
+  ],
+  "dedup_note": "exp_a_full/benchmark.json was a byte-identical duplicate of exp_a/benchmark.json and was excluded."
 }

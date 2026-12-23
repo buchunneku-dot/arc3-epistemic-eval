@@ -5,7 +5,7 @@
 ## 1. Raw Competition Metadata (`baselines/raw_competition/`)
 
 Sanitized verbatim JSON metadata (only absolute local paths redacted):
-- `kaggle_submissions_and_gpu_runs.json` — all 10 `COMPLETE` official Kaggle ARC-AGI-3 submissions (`Public` + final `Private` scores, `v8: 30.60 / 34.76`), `34` ARC-AGI-3 kernels, and `318` logged GPU `benchmark.json` runs (`arm_v4a=49.16`, `bench=80`, `bench2=40`)
+- `kaggle_submissions_and_gpu_runs.json` — all 10 scored ARC-AGI-3 submissions (Public and Private scores) and the `308` logged GPU benchmark runs (one duplicate file excluded)
 - `six_version_comparison_20261028.json` — 6 versions × 10 hard public games (`Qwen3.8-Flash-Next`, 1,800s/game, 10-way concurrency, full per-game & per-level action vectors, startup/runtime seconds, tool audits)
 - `v5_6_gpu_compare_20261027.json` — `v5.6` vs `v5.1` (3 games, `read_skill` counts)
 - `v5_10_vs_v5_1_metrics.json` — `v5.10` vs `v5.1` (3 games, action/time efficiency & skill references)
