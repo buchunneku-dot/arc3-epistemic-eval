@@ -164,6 +164,10 @@ def compare(reference, candidate, game_ids, *, min_passes=3, min_gain=0.5, seed=
         a, b = reference["manifest"].get(key), candidate["manifest"].get(key)
         if a is None or b is None or a != b:
             reasons.append(f"missing or unequal comparison field: {key}")
+    for key in ("adoption_metric", "teacher_adapter"):
+        a, b = reference["manifest"].get(key), candidate["manifest"].get(key)
+        if a != b:
+            reasons.append(f"incompatible measurement version: {key}")
     if not deltas:
         return {"decision": "INSUFFICIENT_EVIDENCE", "reasons": reasons}
     rng = random.Random(seed)

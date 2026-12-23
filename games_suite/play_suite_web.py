@@ -1,4 +1,4 @@
-"""Zero-dependency local browser player for our 10 original 64x64 benchmark games.
+"""Zero-dependency local browser player for our original 64x64 benchmark games.
 
 Usage:
     python -m games_suite.play_suite_web --port 8001 --blind
@@ -23,7 +23,7 @@ HTML = r"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<title>Original 10-Game Suite Player</title>
+<title>Epistemic-Transfer Bench | Game Suite</title>
 <style>
   body { margin:0; background:#0b0d12; color:#e5e7eb; font-family:system-ui,sans-serif; display:flex; flex-direction:column; align-items:center; padding:18px; gap:14px; }
   header { display:flex; flex-wrap:wrap; align-items:center; gap:10px; background:#141821; padding:10px 14px; border-radius:10px; border:1px solid #262c3a; }
@@ -43,7 +43,7 @@ HTML = r"""<!doctype html>
 </head>
 <body>
 <header>
-  <strong>Original 10-Game Suite</strong>
+  <strong>Epistemic-Transfer Bench</strong>
   <select id="gameSel"></select>
   <label>seed <input id="seedInp" type="number" value="0" style="width:86px" /></label>
   <button id="randBtn">random seed</button>
@@ -233,7 +233,7 @@ def main():
     BLIND = args.blind
     server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     url = f"http://127.0.0.1:{args.port}/"
-    print(f"Playing our 10 original games at {url}  (Ctrl+C to stop)", flush=True)
+    print(f"Playing {len(list_games())} original games at {url}  (Ctrl+C to stop)", flush=True)
     if not args.no_browser:
         webbrowser.open(url)
     try:

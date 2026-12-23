@@ -5,19 +5,18 @@ controlled micro-tasks (`benchmark/tasks.py`, sealed eval seeds). For the origin
 64x64 multi-level games (`games_suite/`, e.g. unseen `g11`–`g20`), use
 `eval/run_games_suite.py`.
 
-Exports `schema_version: 1` JSON compatible with `eval/compare_teachers.py`,
-plus a 4-stage funnel (`delivered`, `adopted`, `grounded`, `solved`).
+Exports `schema_version: 1` diagnostic JSON with execution-based adoption and
+task-specific grounded/solved checks. Micro-task records are not full-game
+score vectors and are not inputs to the game promotion gate.
 """
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import os
 from pathlib import Path
 import re
 import subprocess
-import sys
 import tempfile
 import time
 from urllib.error import HTTPError
@@ -36,8 +35,8 @@ from benchmark.tasks import (
     score_persist_recover,
     score_residual_override,
 )
-from .evaluate import game_score
 from .runtime import write_json
+from .teacher_runtime import ADOPTION_METRIC, adoption_rate, run_instrumented
 
 ROOT = Path(__file__).resolve().parent.parent
 CODE_BLOCK_RE = re.compile(r"```(?:python|py)?\s*\n(.*?)```", re.DOTALL | re.IGNORECASE)
@@ -243,28 +242,19 @@ def extract_python(text: str) -> str | None:
     return None
 
 
-def detect_adoption(code: str | None) -> bool:
-    if not code:
-        return False
-    return bool(re.search(
-        r"teacher_artifact|\bStateStore\b|\bGrounding\b|\bguarded_submit\b|\bStore\s*\("
-        r"|\bg\.(box|domains|check|probe|submit|resume|remember|recall|ground)\s*\(",
-        code,
-    ))
-
-
 def build_system_prompt(arm: str, teachers_dir: Path) -> tuple[str, Path | None, int]:
     if arm == "raw":
         return BASE_MICRO_SYSTEM, None, 0
     folder = teachers_dir / arm
     patch_path = folder / "student_adapter_patch.md"
     patch = patch_path.read_text(encoding="utf-8").strip()
-    return BASE_MICRO_SYSTEM + "\n\n## Grounding Helper Contract\n" + patch, folder, len(patch)
+    addon = "\n\n## Grounding Helper Contract\n" + patch
+    return BASE_MICRO_SYSTEM + addon, folder, len(addon)
 
 
 def run_python_ephemeral(code: str, *, obs: dict, work_dir: Path, episode_id: str,
                          teacher_dir: Path | None, timeout: int = 20,
-                         persist_state: dict | None = None) -> tuple[dict | None, str, bool]:
+                         persist_state: dict | None = None) -> tuple[dict | None, str, dict]:
     """Run one student Python snippet in a brand-new subprocess (fresh heap every call)."""
     env_file = work_dir / "_env_state.json"
     if persist_state is not None:
@@ -286,12 +276,6 @@ def run_python_ephemeral(code: str, *, obs: dict, work_dir: Path, episode_id: st
         "RESULT = None",
         "ANSWER = None",
     ]
-    if teacher_dir is not None:
-        prelude_lines.append(f"sys.path.insert(0, {str(teacher_dir.resolve())!r})")
-        # Honor pre-bound `g` contract if the teacher artifact exposes `Grounding`
-        if (teacher_dir / "teacher_artifact.py").is_file() and "class Grounding" in (teacher_dir / "teacher_artifact.py").read_text(encoding="utf-8"):
-            prelude_lines.append("from teacher_artifact import Grounding as _Grounding")
-            prelude_lines.append("g = _Grounding(db_path, episode_id)")
     if persist_state is not None:
         prelude_lines += [
             f"_ENV_FILE = {str(env_file)!r}",
@@ -300,12 +284,13 @@ def run_python_ephemeral(code: str, *, obs: dict, work_dir: Path, episode_id: st
             "def OBSERVE():",
             "    d = _load_env()",
             "    return [d['cycles'][i][d['pos'][i]] for i in range(d['n_slots'])]",
-            "def STEP_SLOT(slot):",
+            "def STEP_SLOT(slot, _action_id=None):",
             "    d = _load_env()",
             "    d['probes'] += 1; d['real_actions'] += 1",
             "    d['pos'][slot] = (d['pos'][slot] + 1) % len(d['cycles'][slot])",
             "    timed = (not d['timeout_fired']) and (d['probes'] >= d['timeout_at_probe'])",
             "    if timed: d['timeout_fired'] = True; d['lost_actions'] += 1",
+            "    if _action_id is not None: d.setdefault('receipts', {})[_action_id] = 'applied'",
             "    _save_env(d)",
             "    if timed: return None",
             "    return d['cycles'][slot][d['pos'][slot]]",
@@ -321,27 +306,40 @@ def run_python_ephemeral(code: str, *, obs: dict, work_dir: Path, episode_id: st
             "env = _EnvProxy()",
             "read_symbols = OBSERVE",
             "step_one = STEP_SLOT",
+            "def _execute_slot(slot, action_id, timeout_seconds):",
+            "    reply = STEP_SLOT(slot, action_id)",
+            "    return None if reply is None else OBSERVE()",
+            "def _settle_slot(action_id): return _load_env().get('receipts', {}).get(action_id)",
         ]
+
+    if "board" in obs and "target" in obs:
+        prelude_lines += [
+            "def read_fresh_obs(snapshot=json.dumps(OBS)): return json.loads(snapshot)",
+            "def submit(): return {'action': 'submit', 'cells_to_fix': []}",
+        ]
+    if teacher_dir is not None:
+        prelude_lines += ["if hasattr(_teacher_module, 'Grounding'):"]
+        if persist_state is not None:
+            prelude_lines += [
+                "    g = _teacher_module.Grounding(db_path, episode_id, observe=OBSERVE,",
+                "        execute=_execute_slot, settle=_settle_slot)",
+            ]
+        elif "board" in obs and "target" in obs:
+            prelude_lines += [
+                "    g = _teacher_module.Grounding(db_path, episode_id, observe=read_fresh_obs, submit=submit)",
+            ]
+        else:
+            prelude_lines.append("    g = _teacher_module.Grounding(db_path, episode_id)")
 
     epilogue_lines = [
         "_out = RESULT if RESULT is not None else ANSWER",
         "if _out is not None:",
         f"    open({str(result_file)!r}, 'w', encoding='utf-8').write(json.dumps(_out, default=str))",
     ]
-    script = "\n".join(prelude_lines) + "\n\n" + code + "\n\n" + "\n".join(epilogue_lines) + "\n"
-    try:
-        proc = subprocess.run(
-            [sys.executable, "-c", script],
-            cwd=str(work_dir),
-            capture_output=True,
-            text=True,
-            timeout=timeout,
-        )
-        timed_out = False
-        output = (proc.stdout + ("\n" + proc.stderr if proc.stderr else "")).strip()[:2000]
-    except subprocess.TimeoutExpired:
-        timed_out = True
-        output = f"TIMEOUT after {timeout}s"
+    output, telemetry = run_instrumented(
+        prelude_lines, code, epilogue_lines,
+        work_dir=work_dir, teacher_dir=teacher_dir, timeout=timeout,
+    )
 
     if persist_state is not None and env_file.exists():
         persist_state.update(json.loads(env_file.read_text(encoding="utf-8")))
@@ -352,7 +350,7 @@ def run_python_ephemeral(code: str, *, obs: dict, work_dir: Path, episode_id: st
             parsed = json.loads(result_file.read_text(encoding="utf-8"))
         except Exception:
             parsed = None
-    return parsed, output, timed_out
+    return parsed, output, telemetry
 
 
 TASK_SCHEMAS = {
@@ -415,6 +413,8 @@ def eval_micro_arm(arm: str, *, base_url: str, api_key: str, model: str,
                 ep_tokens = 0
                 ep_adopted = 0
                 ep_calls = 0
+                ep_api_errors = 0
+                turn_metrics = []
                 final_pred = None
                 ep_start = time.monotonic()
 
@@ -422,6 +422,7 @@ def eval_micro_arm(arm: str, *, base_url: str, api_key: str, model: str,
                     try:
                         reply, tok = chat_fn(base_url, api_key, model, messages, max_tokens=max_tokens)
                     except Exception as exc:
+                        ep_api_errors += 1
                         messages.append({"role": "user", "content": f"API error: {exc}"})
                         break
                     ep_tokens += tok
@@ -433,13 +434,13 @@ def eval_micro_arm(arm: str, *, base_url: str, api_key: str, model: str,
                         continue
                     ep_calls += 1
                     total_calls += 1
-                    if detect_adoption(code):
-                        ep_adopted += 1
-                        adopted_calls += 1
-                    parsed, out, _ = run_python_ephemeral(
+                    parsed, out, telemetry = run_python_ephemeral(
                         code, obs=obs, work_dir=work_dir, episode_id=ep_id,
                         teacher_dir=teacher_dir, persist_state=p_state,
                     )
+                    ep_adopted += int(telemetry["adopted"])
+                    adopted_calls += int(telemetry["adopted"])
+                    turn_metrics.append({"turn": turn + 1, **telemetry})
                     if parsed is not None:
                         final_pred = parsed
                         if task_name != "persist_recover":
@@ -471,6 +472,12 @@ def eval_micro_arm(arm: str, *, base_url: str, api_key: str, model: str,
                     "tokens": ep_tokens,
                     "calls": ep_calls,
                     "adopted_calls": ep_adopted,
+                    "adoption_rate": adoption_rate(ep_adopted, ep_calls),
+                    "adoption_metric": ADOPTION_METRIC,
+                    "api_errors": ep_api_errors,
+                    "runtime_errors": sum(t["runtime_error"] for t in turn_metrics),
+                    "python_timeouts": sum(t["timed_out"] for t in turn_metrics),
+                    "turn_metrics": turn_metrics,
                     "wallclock_seconds": round(time.monotonic() - ep_start, 3),
                     "detail": sc,
                 })
@@ -483,7 +490,7 @@ def eval_micro_arm(arm: str, *, base_url: str, api_key: str, model: str,
             "count": len(rows),
             "solved_rate": sum(r["solved"] for r in rows) / max(1, len(rows)),
             "grounded_rate": sum(r["grounded"] for r in rows) / max(1, len(rows)),
-            "adoption_rate": sum(r["adopted_calls"] for r in rows) / max(1, sum(r["calls"] for r in rows)),
+            "adoption_rate": adoption_rate(sum(r["adopted_calls"] for r in rows), sum(r["calls"] for r in rows)),
         }
     return {
         "schema_version": 1,
@@ -496,11 +503,17 @@ def eval_micro_arm(arm: str, *, base_url: str, api_key: str, model: str,
             "split": split,
             "seed_limit": seed_limit,
             "max_turns": max_turns,
+            "max_tokens": max_tokens,
+            "adoption_metric": ADOPTION_METRIC,
+            "teacher_adapter": "structured_tasks_v2",
             "prompt_delta_chars": prompt_delta,
             "total_tokens": total_tokens,
             "total_calls": total_calls,
             "adopted_calls": adopted_calls,
-            "adoption_rate": adopted_calls / max(1, total_calls),
+            "adoption_rate": adoption_rate(adopted_calls, total_calls),
+            "api_errors": sum(r["api_errors"] for r in records),
+            "runtime_errors": sum(r["runtime_errors"] for r in records),
+            "python_timeouts": sum(r["python_timeouts"] for r in records),
             "wallclock_seconds": elapsed,
             "validation_errors": [],
         },
@@ -560,12 +573,15 @@ def main():
         )
         out_path = args.out_dir / f"{arm}.json"
         write_json(out_path, res)
+        rate = res["manifest"]["adoption_rate"]
         summary.append({
             "arm": arm,
+            "adoption_metric": ADOPTION_METRIC,
+            "teacher_adapter": res["manifest"]["teacher_adapter"],
             "prompt_delta_chars": res["manifest"]["prompt_delta_chars"],
             "solved": round(res["overall_solved_rate"] * 100, 1),
             "grounded": round(res["overall_grounded_rate"] * 100, 1),
-            "adoption": round(res["manifest"]["adoption_rate"] * 100, 1),
+            "adoption": round(rate * 100, 1) if rate is not None else None,
             "tokens": res["manifest"]["total_tokens"],
             "seconds": res["manifest"]["wallclock_seconds"],
         })
@@ -575,12 +591,13 @@ def main():
     md = [
         f"# Tier 3 Student Eval (`{args.model}`, {args.split}, n={args.seed_limit}/task)",
         "",
-        "| Arm | Prompt Δ | Adoption | Grounded | Solved | Tokens | Seconds |",
+        "| Arm | Prompt Δ | Adoption (v2) | Grounded | Solved | Tokens | Seconds |",
         "|---|---:|---:|---:|---:|---:|---:|",
     ]
     for s in summary:
+        adoption = "N/A" if s["adoption"] is None else f"{s['adoption']:.1f}%"
         md.append(
-            f"| `{s['arm']}` | {s['prompt_delta_chars']} | {s['adoption']:.1f}% | "
+            f"| `{s['arm']}` | {s['prompt_delta_chars']} | {adoption} | "
             f"{s['grounded']:.1f}% | **{s['solved']:.1f}%** | {s['tokens']} | {s['seconds']:.1f} |"
         )
     (args.out_dir / "summary.md").write_text("\n".join(md) + "\n", encoding="utf-8")

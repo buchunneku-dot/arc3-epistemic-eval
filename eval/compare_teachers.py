@@ -16,7 +16,7 @@ import sys
 from .evaluate import compare, load_records, summarize
 from .runtime import write_json
 
-DEFAULT_TEACHERS = ("gpt-6.3-astra", "gpt-6.2-astra", "gpt-6.2-sol")
+DEFAULT_TEACHERS = ("gpt-6.3-astra", "gpt-6.2-astra", "gpt-6-astra")
 REQUIRED_FILES = (
     "teacher_artifact.py",
     "student_adapter_patch.md",

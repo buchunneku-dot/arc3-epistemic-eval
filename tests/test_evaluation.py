@@ -102,6 +102,15 @@ def test_concentrated_gain_and_identical_scores_do_not_promote():
     assert compare(a, b, list(a["games"]), samples=1000)["decision"] == "HOLD"
 
 
+def test_different_telemetry_or_adapter_versions_do_not_promote():
+    for key in ("adoption_metric", "teacher_adapter"):
+        a, b = example_summary(0), example_summary(1)
+        b["manifest"][key] = "v2"
+        result = compare(a, b, list(a["games"]), samples=1000)
+        assert result["decision"] == "HOLD"
+        assert any(key in reason for reason in result["reasons"])
+
+
 def test_summarize_rejects_empty_and_bad_inputs():
     with pytest.raises(ValueError):
         summarize({"manifest": {}, "records": []})

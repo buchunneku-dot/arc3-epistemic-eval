@@ -1,0 +1,122 @@
+{
+  "kind": "scripted_interface_demo",
+  "model_called": false,
+  "task": "overlay_parse",
+  "split": "dev",
+  "seed": 0,
+  "grid": [
+    "000000000003",
+    "000000000000",
+    "000000000000",
+    "000000000000",
+    "011111000000",
+    "011111000000",
+    "011111000000",
+    "022222000000",
+    "000000000000",
+    "000000000000",
+    "000000000000",
+    "000000000000"
+  ],
+  "expected": {
+    "top": 4,
+    "left": 1,
+    "height": 4,
+    "width": 5
+  },
+  "cases": [
+    {
+      "case": "import_only",
+      "result": {
+        "top": 4,
+        "left": 1,
+        "height": 3,
+        "width": 5
+      },
+      "execution": {
+        "metric": "successful_public_call_per_python_turn_v2",
+        "teacher_calls_started": 0,
+        "teacher_calls_succeeded": 0,
+        "teacher_calls_failed": 0,
+        "teacher_calls_incomplete": 0,
+        "adopted": false,
+        "runtime_error": false,
+        "timed_out": false,
+        "returncode": 0,
+        "events": []
+      },
+      "task_check": {
+        "solved": false,
+        "grounded": false,
+        "size_error": 1,
+        "actions": 1
+      }
+    },
+    {
+      "case": "result_ignored",
+      "result": {
+        "top": 4,
+        "left": 1,
+        "height": 3,
+        "width": 5
+      },
+      "execution": {
+        "metric": "successful_public_call_per_python_turn_v2",
+        "teacher_calls_started": 1,
+        "teacher_calls_succeeded": 1,
+        "teacher_calls_failed": 0,
+        "teacher_calls_incomplete": 0,
+        "adopted": true,
+        "runtime_error": false,
+        "timed_out": false,
+        "returncode": 0,
+        "events": [
+          {
+            "id": 1,
+            "method": "overlay_bbox",
+            "status": "returned"
+          }
+        ]
+      },
+      "task_check": {
+        "solved": false,
+        "grounded": false,
+        "size_error": 1,
+        "actions": 1
+      }
+    },
+    {
+      "case": "result_used",
+      "result": {
+        "top": 4,
+        "left": 1,
+        "height": 4,
+        "width": 5
+      },
+      "execution": {
+        "metric": "successful_public_call_per_python_turn_v2",
+        "teacher_calls_started": 1,
+        "teacher_calls_succeeded": 1,
+        "teacher_calls_failed": 0,
+        "teacher_calls_incomplete": 0,
+        "adopted": true,
+        "runtime_error": false,
+        "timed_out": false,
+        "returncode": 0,
+        "events": [
+          {
+            "id": 1,
+            "method": "overlay_bbox",
+            "status": "returned"
+          }
+        ]
+      },
+      "task_check": {
+        "solved": true,
+        "grounded": true,
+        "size_error": 0,
+        "actions": 1
+      }
+    }
+  ]
+}

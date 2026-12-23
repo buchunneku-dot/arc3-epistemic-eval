@@ -1,68 +1,44 @@
 # Epistemic-Transfer Bench
 
-Evaluation suite measuring **how frontier teacher model capability affects a fixed smaller student model** via inference-time verification contracts (`<= 2,000` chars) on unfamiliar `64×64`, 16-color grid environments (zero weight training or fine-tuning).
+**Can a frontier model teach a smaller agent to test its own assumptions in an unfamiliar environment, without retraining it or increasing the cost of solving the task?**
 
-## Methodology
+Building on ARC-AGI-3, we study how agents discover rules, remember evidence and recover from mistakes. This repository is a runnable sample of our long-term research. A teacher model writes small Python tools. We give a fixed student access to those tools and compare its behavior with the same student working unaided.
 
-- **Splits & contamination:** 25 public ARC-AGI-3 demos are calibration/regression-only; unseen eval uses 20 original procedural games (`games_suite/`, `g11`–`g20` held out) and 4 fault-injected micro-tasks (`benchmark/`, sealed `eval` seeds `1000–1049`).
-- **Controls:** Matched action/turn/time/token budgets; fresh Python subprocess per tool call (only `WORK_DIR`/SQLite persists); reference solvers; 4-stage funnel (`Delivered → Adopted → Grounded → Solved & Cost`).
-- **Statistics:** Official level-weighted RHAE score, equal-weight mean across games (zeros kept, no best-of-`k`), paired game-cluster bootstrap 95% CIs (`10,000` resamples, seed `20261024`).
-- **Evaluation splits:** ARC-AGI-3 uses 25 public demos, 55 semi-private games (*Public split*), and 55 fully private games (*Private split*, final unseen score).
+## What led us here
 
-## Components
+In a [single-seed pilot across ten games](baselines/games_suite_g11_g20_luna_med.json), giving the student access to three alternative toolkits cost **16,016 to 29,271 extra tokens per game** on average, depending on the toolkit. Across all 40 episodes, the student never cleared a level. On [simpler diagnostic tasks](RESULTS.md), two unaided students solved 19 and 20 of 20 cases respectively.
 
-| Component | Scope | Verification |
-|---|---|---|
-| `games_suite/` | 20 original `64×64`, 6-level games (120 stages) | `600/600` verified (`g11`–`g20`: `solver=100.0`, `random=0.0`) |
-| `benchmark/` | 4 fault-injected micro-tasks (`dev 0–19`, `eval 1000–1049`) | `oracle=100.0%` · `naive=7.5%` (n=50/task) |
-| `teachers/` | 3 isolated stdlib contracts (`gpt-6.3-astra`, `gpt-6.2-astra`, `gpt-6-astra`) | `PASS / PASS / PASS` (`<= 2,000` chars; `reasoning_effort=max`) |
-| `baselines/` | 7 sanitized run-metadata JSONs (10 submissions, 308 GPU benchmark runs, 60 hard-game runs = 6 variants × 10 games × 1 run, 24 API runs) + example JSONs + `bootstrap_cis.json` | Reproducible from JSON |
+These extremes make the teachers hard to compare. To understand what happened between receiving a tool and taking an action, we also needed a better measure of tool use. The old evaluator counted references in generated code, even when the code never called the tool.
 
-## Verified Results
+## How we measure tool use
 
-**Blind-Evaluated ARC-AGI-3 Submissions (10 scored; each row is a single submission, so Public/Private differences carry run-to-run noise)**
+The [offline example](comparisons/execution_example.json) uses an object whose bottom row changes color on contact. Three scripts see the same grid. The correct height is four cells.
 
-| Strategy | Public (55 semi-private) | **Private (55 fully private)** |
-|---|---:|---:|
-| Baseline runtime + fault protections + score-aware prompt | `28.10` | `30.23` |
-| Expanded prompt with 10 full skill cards (`+92.5%` text) | `26.55` | `30.04` |
-| Instrumented runtime (memory + heuristic priority + repeat guard) | `29.14` | `28.00` |
-| Instrumented runtime + pace-aware slot priority | `24.13` | `26.83` |
-| Instrumented runtime + probe-then-priority handover | `24.43` | `31.31` |
-| **Minimal runtime: solved-level memory + fault protections only** | **`30.60`** | **`34.76`** |
+| Student script | Tool returned | Reported height | Correct |
+|---|---|---:|---|
+| Imports the tool and measures only the body | No | 3 | No |
+| Calls the tool but ignores its result | Yes | 3 | No |
+| Uses the returned measurement | Yes | 4 | Yes |
 
-**Controlled Comparisons (Paired Game-Cluster Bootstrap 95% CIs)**
+We measure adoption as the share of Python turns with at least one successful teacher call. All three toolkits now share a common game interface. We log exceptions and interruptions separately. Whether a returned value influenced the student's next action remains an open question in real runs.
 
-| Intervention vs Control | Scope | Score | Δ (95% CI) |
-|---|---|---:|---:|
-| Persistent knowledge + prediction checks | 10 hard GPU games (`1,800s`) | `25.63 → 30.01` | **`+4.38 [+0.97, +9.05]`** |
-| Unadopted hypothesis / experiment API (`0` adopted) | 10 hard GPU games (`1,800s`) | `30.01 → 7.20` | **`−22.81 [−46.79, −1.66]`** |
-| Opening guide + vision adapter | 3 matched API games (`14m58s`) | `1.46 → 9.52` | **`+8.06 [0.00, +14.29]`** |
-| Updated scaffolding | 3 matched API games (`600s`) | `8.95 → 16.67` | **`+7.72 [0.00, +18.40]`** |
-| Optional on-demand skill lookup (`0/285` reads) | 3 historical GPU games | `82.36 → 57.96` | `−24.40 [−52.38, +27.92]` |
+## Proposed Voyager collaboration
 
-**Illustrative Example Experiments (`HOLD` — Single-Seed / Small-Sample)**
+We would ask GPT-Ada to design verification and memory tools from examples of failed decisions. Can it help a smaller agent recognize contradictory evidence early enough to change its next action?
 
-- **`g11`–`g20` (`seed=1000`, `gpt-6-luna medium`, Python loop, `err=0`, `trunc=0/1600`):** All 4 arms scored `0.00` (`solver=100.0`, `random=0.0`). Adoption: `0.0%` (`6.3`), `1.5%` (`6.2`), `19.2%` (`6`). Token Δ: `+16,016` to `+29,271`/game (95% CIs `> 0`). `6-astra` cut actions `16.1 → 7.3` (`−8.8 [−11.4, −6.1]`).
-- **Micro-tasks (`eval` `1000–1004`, `n=5`/task, `max_tokens=1536`, `raw` ceiling `95–100%`):** No contract beat `raw`; cost `2.0×–7.7×` tokens (`gpt-6-luna max` zero-code: `0/20 → 6/20–14/20`).
-- **Public 25 text-grid (25/25, `err=0`, `max_tokens=8192`):** `deepseek-flash` `0.49` (46.3% truncated) vs `gpt-6-luna max` `0.18` (32.1% truncated), CI `+0.31 [−0.26, +0.98]` (4-pass multimodal M2: `46.49`).
+We would calibrate difficulty on development tasks, freeze multiple independent designs per teacher, then test each on at least 10 fresh games with 3 trials per game. The student, interface and resource limits would stay fixed. Success means more tasks completed at equal or lower token cost.
 
-## Next Step
+We would share paired results, timing and call records with OpenAI, including cases where tools go unused, raise exceptions or return successfully while the agent still fails. These cases give researchers specific behaviors to retest across model releases.
 
-The data above isolates three failure modes that unit tests miss: **non-adoption**, **token/action starvation**, and **complexity penalty over minimal grounding**. We seek stronger frontier model access to test whether it can fix them on unseen `g11`–`g20` games and multi-seed splits (`>= 10 games × >= 3 trials`):
+## Run locally
 
-- High adoption with zero action starvation (`Δ actions >= 0`)
-- Token-neutral or lower cost (`Δ tokens <= 0`)
-- Positive paired game-cluster bootstrap 95% CI lower bound (`> 0`), exported as sanitized `schema_version: 1` JSON with zero dropped failures
-
-Details & raw metadata: [`RESULTS.md`](RESULTS.md) · Protocol & attribution: [`PROTOCOL.md`](PROTOCOL.md).
-
-## Reproduce
+Python 3.10+ · No model API required
 
 ```bash
+python -m eval.demo_transfer
+python -m pip install -r requirements.txt
 python -m pytest tests/ -q
-python -m eval.run_games_suite --policy solver --seed 1000 --output /tmp/solver.json
-python -m eval.run_games_suite --policy random --seed 1000 --max-actions 96 --output /tmp/random.json
-python -m benchmark.run_micro --split eval --policy oracle
-python -m eval.compare_teachers --teachers gpt-6.3-astra gpt-6.2-astra gpt-6-astra --audit-only --output comparisons/audit.json
+python -m eval.run_games_suite --policy solver --seed 0 --output results/solver.json
 ```
+
+Explore [20 games and 120 levels](games_suite/) with `python -m games_suite.play_suite_web --blind`. The repository also includes [four diagnostic tasks](benchmark/), [three teacher implementations](teachers/), the [evaluation protocol](PROTOCOL.md) and [archived results](RESULTS.md).

@@ -2,6 +2,8 @@
 
 *All experiments evaluate **inference-time scaffolding and tool contracts** (zero weight training or fine-tuning). Sections 3, 4, and 6 are **illustrative example experiments** (`HOLD`). All paired 95% CIs use game-cluster bootstrap (`10,000` resamples, seed `20261024`) from `baselines/bootstrap_cis.json`.*
 
+**Archived measurements.** In Sections 3–4, adoption counts code references, which can include unexecuted calls. The field `api_errors=0` leaves Python failures unmeasured. [Runtime v2](PROTOCOL.md) records actual calls and changes the game interface. The student experiments below predate these changes. Both arms need fresh runs for a v2 comparison.
+
 ## 1. Raw Competition Metadata (`baselines/raw_competition/`)
 
 Sanitized verbatim JSON metadata (only absolute local paths redacted):

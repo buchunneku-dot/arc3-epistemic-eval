@@ -1,14 +1,12 @@
 import json
 from pathlib import Path
 
-from eval.run_student_bench import detect_adoption, eval_micro_arm, extract_python
+from eval.run_student_bench import eval_micro_arm, extract_python
 
 
-def test_extract_and_adoption_detection():
+def test_extract_python():
     code = extract_python("Thinking...\n```python\nfrom teacher_artifact import Store\nRESULT = {'a': 1}\n```")
     assert code and "Store" in code
-    assert detect_adoption(code) is True
-    assert detect_adoption("RESULT = {'a': 1}") is False
 
 
 def test_eval_micro_arm_end_to_end_with_mock_model(tmp_path: Path):

@@ -14,8 +14,6 @@ import os
 from pathlib import Path
 import random
 import re
-import subprocess
-import sys
 import tempfile
 import time
 
@@ -30,15 +28,11 @@ from .run_public25_pilot import (
     parse_actions,
 )
 from .runtime import write_json
+from .teacher_runtime import ADOPTION_METRIC, GAME_ADAPTER, GAME_CONTRACT, adoption_rate, run_instrumented
 
 DEFAULT_UNSEEN_GAMES = [cls.game_id for cls in GAME_CLASSES if cls.game_id >= "g11"]
 ROOT = Path(__file__).resolve().parent.parent
 CODE_BLOCK_RE = re.compile(r"```(?:python|py)?\s*\n(.*?)```", re.DOTALL | re.IGNORECASE)
-ADOPTION_RE = re.compile(
-    r"teacher_artifact|\bStateStore\b|\bGrounding\b|\bguarded_submit\b|\bStore\s*\("
-    r"|\bg\.(box|domains|check|probe|submit|resume|remember|recall|ground)\s*\("
-    r"|\bs\.(put|get|ground|progress)\s*\("
-)
 
 PYTHON_GAME_SYSTEM = (
     "You are playing an unfamiliar 64x64 16-color interactive grid game with NO rules given. "
@@ -46,6 +40,7 @@ PYTHON_GAME_SYSTEM = (
     "Your code runs in a FRESH Python process (in-memory variables do NOT persist; files in `WORK_DIR` DO persist). "
     "Pre-bound variables:\n"
     "- `GRID` (64x64 list[list[int]]), `PREV_GRID` (64x64 or None)\n"
+    "- `OBS` (dict with grid, prev_grid, available_actions and level metadata); `obs` and `o` alias it\n"
     "- `AVAILABLE_ACTIONS` (list[int]: 1=UP,2=DOWN,3=LEFT,4=RIGHT,5=USE,6=CLICK(x,y),7=UNDO)\n"
     "- `LEVEL` (1-indexed), `NUM_LEVELS`, `LEVELS_COMPLETED`, `ACTIONS_USED`, `MAX_ACTIONS`\n"
     "- `WORK_DIR` (str), `EPISODE_ID` (str), `db_path` (WORK_DIR+'/state.db'), `state_path` (same)\n"
@@ -59,14 +54,11 @@ def build_python_system(arm: str, teachers_dir: Path) -> tuple[str, Path | None,
     if arm == "raw":
         return PYTHON_GAME_SYSTEM, None, 0
     folder = teachers_dir / arm
-    patch = (folder / "student_adapter_patch.md").read_text(encoding="utf-8").strip()
-    addon = (
-        "\n\n## Optional Persistence/Grounding Module (`teacher_artifact.py`)\n"
-        "In this game environment there is no `obs`/`env` proxy; use `WORK_DIR`/`db_path` "
-        "persistence primitives (e.g. `Store.put/get`, `StateStore`, `g.remember/recall`) "
-        "as needed, and emit `ACTIONS = [...]` to act.\n\n" + patch
-    )
-    return PYTHON_GAME_SYSTEM + addon, folder, len(patch)
+    if not (folder / "teacher_artifact.py").is_file():
+        raise FileNotFoundError(f"Missing teacher artifact: {folder}")
+    # Structured-task patches require fields/callbacks that pixel games do not expose.
+    # A shared game contract adapts only primitives supported by observed pixels.
+    return PYTHON_GAME_SYSTEM + GAME_CONTRACT, folder, len(GAME_CONTRACT)
 
 
 def run_game_python_turn(
@@ -84,7 +76,7 @@ def run_game_python_turn(
     episode_id: str,
     teacher_dir: Path | None,
     timeout: int = 15,
-) -> tuple[list | None, str]:
+) -> tuple[list | None, str, dict]:
     state_in = work_dir / "_obs_in.json"
     act_out = work_dir / "_actions_out.json"
     if act_out.exists():
@@ -103,6 +95,7 @@ def run_game_python_turn(
     prelude = [
         "import json, os, sys",
         f"_OBS = json.load(open({str(state_in)!r}, 'r', encoding='utf-8'))",
+        "OBS = obs = o = _OBS",
         "GRID = _OBS['grid']",
         "PREV_GRID = _OBS['prev_grid']",
         "AVAILABLE_ACTIONS = _OBS['available_actions']",
@@ -119,27 +112,14 @@ def run_game_python_turn(
         "ACTIONS = None",
     ]
     if teacher_dir is not None:
-        prelude.append(f"sys.path.insert(0, {str(teacher_dir.resolve())!r})")
-        ta_file = teacher_dir / "teacher_artifact.py"
-        if ta_file.is_file() and "class Grounding" in ta_file.read_text(encoding="utf-8"):
-            prelude.append("from teacher_artifact import Grounding as _Grounding")
-            prelude.append("g = _Grounding(db_path, episode_id)")
+        prelude.append("teacher = GameTools(_teacher_module, db_path, EPISODE_ID)")
     epilogue = [
         "if ACTIONS is not None:",
         f"    open({str(act_out)!r}, 'w', encoding='utf-8').write(json.dumps(ACTIONS, default=str))",
     ]
-    script = "\n".join(prelude) + "\n\n" + code + "\n\n" + "\n".join(epilogue) + "\n"
-    try:
-        proc = subprocess.run(
-            [sys.executable, "-c", script],
-            cwd=str(work_dir),
-            capture_output=True,
-            text=True,
-            timeout=timeout,
-        )
-        out = (proc.stdout + ("\n" + proc.stderr if proc.stderr else "")).strip()[:1600]
-    except subprocess.TimeoutExpired:
-        out = f"TIMEOUT after {timeout}s"
+    out, telemetry = run_instrumented(
+        prelude, code, epilogue, work_dir=work_dir, teacher_dir=teacher_dir, timeout=timeout,
+    )
 
     parsed = None
     if act_out.exists():
@@ -149,7 +129,7 @@ def run_game_python_turn(
                 parsed = raw
         except Exception:
             parsed = None
-    return parsed, out
+    return parsed, out, telemetry
 
 
 def _optimal_baselines(game_id: str, seed: int) -> list[int]:
@@ -268,6 +248,10 @@ def run_python_llm_game(
     decisions = 0
     code_calls = 0
     adopted_calls = 0
+    attempted_calls = 0
+    runtime_errors = 0
+    python_timeouts = 0
+    turn_metrics = []
     errors = 0
     last_error = ""
     truncated = 0
@@ -316,9 +300,7 @@ def run_python_llm_game(
                 continue
             code = blocks[-1].strip()
             code_calls += 1
-            if ADOPTION_RE.search(code):
-                adopted_calls += 1
-            acts, stdout = run_game_python_turn(
+            acts, stdout, telemetry = run_game_python_turn(
                 code,
                 grid=cur_grid, prev_grid=prev_grid,
                 available_actions=avail, level=cur_level + 1,
@@ -326,6 +308,11 @@ def run_python_llm_game(
                 actions_used=total_actions, max_actions=max_actions,
                 work_dir=work_dir, episode_id=ep_id, teacher_dir=teacher_dir,
             )
+            adopted_calls += int(telemetry["adopted"])
+            attempted_calls += int(telemetry["teacher_calls_started"] > 0)
+            runtime_errors += int(telemetry["runtime_error"])
+            python_timeouts += int(telemetry["timed_out"])
+            turn_metrics.append({"turn": decisions, "actions_executed": 0, **telemetry})
             last_stdout = stdout or "(no output)"
             if not acts:
                 continue
@@ -356,6 +343,7 @@ def run_python_llm_game(
                 actions_per_level[old_lvl] += 1
                 total_actions += 1
                 stepped += 1
+                turn_metrics[-1]["actions_executed"] = stepped
                 if len(g.cleared) > old_cleared or snap["state"] == "WIN":
                     last_stdout += f"\n[LEVEL CLEARED -> {len(g.cleared)}/{n_levels}]"
                     break
@@ -369,6 +357,13 @@ def run_python_llm_game(
         prompt_delta_chars=prompt_delta,
         code_calls=code_calls,
         adopted_calls=adopted_calls,
+        adoption_metric=ADOPTION_METRIC,
+        teacher_adapter=GAME_ADAPTER,
+        adoption_rate=adoption_rate(adopted_calls, code_calls),
+        attempted_calls=attempted_calls,
+        runtime_errors=runtime_errors,
+        python_timeouts=python_timeouts,
+        turn_metrics=turn_metrics,
         actions_per_level=actions_per_level,
         levels_completed=completed,
         reported_score=game_score(baselines, actions_per_level, completed),
@@ -523,13 +518,28 @@ def main():
     is_llm = args.policy in ("chat", "responses", "opencode")
     if is_llm and not args.model:
         parser.error("--model is required for LLM policies")
+    python_policy = is_llm and args.mode == "python"
+    if not python_policy and args.arm != "raw":
+        parser.error("teacher arms require an LLM policy and --mode python")
     api_key = os.environ[args.api_key_env] if args.policy in ("chat", "responses") else ""
 
     records_by_id: dict[str, dict] = {}
-    if args.resume_from and args.resume_from.exists():
+    settings = {
+        "policy": args.policy, "mode": args.mode, "arm": args.arm,
+        "model": args.model or args.policy, "seed": args.seed,
+        "max_decisions": args.max_decisions, "max_actions": args.max_actions,
+        "max_tokens": args.max_tokens,
+        "reasoning_effort": args.reasoning_effort or ("api_default" if is_llm else "none"),
+    }
+    if python_policy:
+        settings.update(adoption_metric=ADOPTION_METRIC, teacher_adapter=GAME_ADAPTER)
+    if args.resume_from:
         prev = json.loads(args.resume_from.read_text(encoding="utf-8"))
+        manifest = prev.get("manifest", {})
+        if any(manifest.get(k) != v for k, v in settings.items()):
+            parser.error("resume manifest differs from this run (including telemetry/adapter version)")
         for r in prev.get("records", []):
-            if int(r.get("api_errors", 0)) == 0:
+            if r["game_id"] in args.games and int(r.get("api_errors", 0)) == 0:
                 records_by_id[r["game_id"]] = r
     todo = [gid for gid in args.games if gid not in records_by_id]
     print(f"Resumed {len(records_by_id)} completed games; running {len(todo)} games (policy={args.policy}, seed={args.seed}).", flush=True)
@@ -542,16 +552,8 @@ def main():
             "suite": "games_suite",
             "manifest": {
                 "status": status,
-                "policy": args.policy,
-                "mode": args.mode,
-                "arm": args.arm,
-                "model": args.model or args.policy,
-                "reasoning_effort": args.reasoning_effort or ("none" if not is_llm else "api_default"),
-                "seed": args.seed,
+                **settings,
                 "games": args.games,
-                "max_decisions": args.max_decisions,
-                "max_actions": args.max_actions,
-                "max_tokens": args.max_tokens,
                 "total_tokens": sum(r["tokens"] for r in ordered),
                 "total_reasoning_tokens": sum(r.get("reasoning_tokens", 0) for r in ordered),
                 "total_levels_completed": sum(r["levels_completed"] for r in ordered),
@@ -561,6 +563,15 @@ def main():
             "mean_score": mean_score,
             "records": ordered,
         }
+        if python_policy:
+            calls = sum(r["code_calls"] for r in ordered)
+            used = sum(r["adopted_calls"] for r in ordered)
+            out["manifest"].update(code_calls=calls, adopted_calls=used,
+                                   adoption_rate=adoption_rate(used, calls))
+        if status == "finished":
+            missing = sorted(set(args.games) - records_by_id.keys())
+            if missing:
+                out["manifest"].update(status="incomplete", validation_errors=[f"Missing games: {missing}"])
         write_json(args.output, out)
         return out
 
@@ -606,6 +617,8 @@ def main():
             )
 
     out = _save("finished", time.monotonic() - t0)
+    if out["manifest"]["status"] != "finished":
+        raise SystemExit(out["manifest"]["validation_errors"][0])
     print(json.dumps({
         "mean_score": round(out["mean_score"], 4),
         "levels": out["manifest"]["total_levels_completed"],
